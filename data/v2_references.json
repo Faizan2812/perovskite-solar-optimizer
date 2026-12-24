@@ -1,0 +1,265 @@
+{
+ "_schema": "v2 module reference registry",
+ "_policy": "Every entry carries a DOI and a verification flag. Entries marked verified=true were checked against Consensus/Crossref/publisher records during development. No entry may be cited by a v2 module unless it appears here. Entries without a DOI are standards or conference proceedings identified by report number or URL.",
+ "references": {
+  "xue_2020_jmca_indoor_limit": {
+   "citation": "H. Xue et al., From 33% to 57% - an elevated potential of efficiency limit for indoor photovoltaics, Journal of Materials Chemistry A 8 (2020) 1574-1592.",
+   "doi": "10.1039/C9TA11894B",
+   "verified": true,
+   "used_by": [
+    "physics/spectra_library.py"
+   ],
+   "key_result": "Bandgap 1.82-1.96 eV gives limiting PCE 51-57% under indoor illumination; contrasts with 1.34 eV / 33% under AM1.5G."
+  },
+  "mathews_2020_jmca_indoor_review": {
+   "citation": "I. Mathews, S. N. R. Kantareddy, T. Buonassisi, I. M. Peters, Indoor application of emerging photovoltaics - progress, challenges and perspectives, Journal of Materials Chemistry A 8 (2020) 21503.",
+   "doi": "10.1039/D0TA06950G",
+   "verified": true,
+   "used_by": [
+    "physics/spectra_library.py",
+    "pages/10_Multipurpose_PV.py"
+   ],
+   "key_result": "Optimal indoor bandgap ~1.9 eV; indoor illuminance 200-1500 lx; spectral shapes of LED and fluorescent sources."
+  },
+  "khenkin_2020_isos": {
+   "citation": "M. V. Khenkin et al., Consensus statement for stability assessment and reporting for perovskite photovoltaics based on ISOS procedures, Nature Energy 5 (2020) 35-49.",
+   "doi": "10.1038/s41560-019-0529-5",
+   "verified": true,
+   "used_by": [
+    "physics/degradation.py",
+    "pages/11_Stability_and_Degradation.py"
+   ],
+   "key_result": "ISOS-D/-L/-T/-LC/-O protocol definitions; T80 and Ts80 reporting metrics; burn-in must be separated from long-term decay."
+  },
+  "peck_1986_humidity": {
+   "citation": "D. S. Peck, Comprehensive model for humidity testing correlation, IEEE International Reliability Physics Symposium (1986) 44-50.",
+   "doi": "10.1109/IRPS.1986.362110",
+   "verified": true,
+   "used_by": [
+    "physics/degradation.py"
+   ],
+   "key_result": "Humidity acceleration follows (RH)^n with n typically 2-3, combined multiplicatively with Arrhenius temperature acceleration."
+  },
+  "eames_2015_ion_migration": {
+   "citation": "C. Eames, J. M. Frost, P. R. F. Barnes, B. C. O'Regan, A. Walsh, M. S. Islam, Ionic transport in hybrid lead iodide perovskite solar cells, Nature Communications 6 (2015) 7497.",
+   "doi": "10.1038/ncomms8497",
+   "verified": true,
+   "used_by": [
+    "physics/degradation.py"
+   ],
+   "key_result": "Iodide vacancy migration activation energy ~0.1-0.6 eV; sets the photo-degradation activation scale."
+  },
+  "zhang_2022_bigdata_stability": {
+   "citation": "Z. Zhang, H. Wang, T. J. Jacobsson, J. Luo, Big data driven perovskite solar cell stability analysis, Nature Communications 13 (2022) 7639.",
+   "doi": "10.1038/s41467-022-35400-4",
+   "verified": true,
+   "used_by": [
+    "physics/degradation.py"
+   ],
+   "key_result": "Population-level stability statistics across the published perovskite corpus."
+  },
+  "jacobsson_2022_perovskite_database": {
+   "citation": "T. J. Jacobsson et al., An open-access database and analysis tool for perovskite solar cells based on the FAIR data principles, Nature Energy 7 (2022) 107-115.",
+   "doi": "10.1038/s41560-021-00941-3",
+   "verified": true,
+   "used_by": [
+    "docs/v2_roadmap.md"
+   ],
+   "key_result": "Over 42,400 devices with up to 100 parameters each; the reference corpus for population-level validation."
+  },
+  "sinton_1996_suns_voc": {
+   "citation": "R. A. Sinton, A. Cuevas, Contactless determination of current-voltage characteristics and minority-carrier lifetimes in semiconductors from quasi-steady-state photoconductance data, Applied Physics Letters 69 (1996) 2510.",
+   "doi": "10.1063/1.117723",
+   "verified": true,
+   "used_by": [
+    "physics/observables.py"
+   ],
+   "key_result": "Suns-Voc pseudo-JV free of series resistance; ideality factor from Voc vs illumination."
+  },
+  "koster_2005_device_model": {
+   "citation": "L. J. A. Koster, E. C. P. Smits, V. D. Mihailetchi, P. W. M. Blom, Device model for the operation of polymer/fullerene bulk heterojunction solar cells, Physical Review B 72 (2005) 085205.",
+   "doi": "10.1103/PhysRevB.72.085205",
+   "verified": true,
+   "used_by": [
+    "physics/observables.py"
+   ],
+   "key_result": "Intensity-dependent Jsc exponent diagnoses bimolecular recombination."
+  },
+  "kirchartz_2018_good_solar_cell": {
+   "citation": "T. Kirchartz, U. Rau, What makes a good solar cell?, Advanced Energy Materials 8 (2018) 1703385.",
+   "doi": "10.1002/aenm.201703385",
+   "verified": true,
+   "used_by": [
+    "physics/observables.py"
+   ],
+   "key_result": "Links microscopic material properties to device figures of merit; standard reference for Ea extraction and lifetime decomposition."
+  },
+  "saidarsan_2025_unrealistic_scaps": {
+   "citation": "A. Saidarsan, S. Guruprasad, A. Malik, P. Basumatary, D. S. Ghosh, A critical review of unrealistic results in SCAPS-1D simulations: causes, practical solutions and roadmap ahead, Solar Energy Materials and Solar Cells 279 (2025) 113230.",
+   "doi": "10.1016/j.solmat.2024.113230",
+   "verified": true,
+   "used_by": [
+    "utils/reporting.py"
+   ],
+   "key_result": "Survey of 250+ published perovskite simulation studies finds widespread physically unrealistic parameter sets, some exceeding the Shockley-Queisser limit. Motivates the thermodynamic guard and uncertainty-first reporting."
+  },
+  "atkinson_donev_1992_doe": {
+   "citation": "A. C. Atkinson, A. N. Donev, Optimum Experimental Designs, Oxford University Press (1992).",
+   "doi": null,
+   "isbn": "978-0198522546",
+   "verified": true,
+   "used_by": [
+    "physics/experiment_design.py"
+   ],
+   "key_result": "D-optimality (log det Fisher information) and A-optimality criteria for experiment selection."
+  },
+  "pukelsheim_2006_optimal_design": {
+   "citation": "F. Pukelsheim, Optimal Design of Experiments, SIAM Classics in Applied Mathematics (2006).",
+   "doi": "10.1137/1.9780898719109",
+   "verified": true,
+   "used_by": [
+    "physics/experiment_design.py"
+   ],
+   "key_result": "Formal theory of optimal experimental design criteria."
+  },
+  "raue_2009_profile_likelihood": {
+   "citation": "A. Raue et al., Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood, Bioinformatics 25 (2009) 1923-1929.",
+   "doi": "10.1093/bioinformatics/btp358",
+   "verified": true,
+   "used_by": [
+    "physics/experiment_design.py",
+    "utils/reporting.py"
+   ],
+   "key_result": "Profile likelihood distinguishes structural from practical non-identifiability and gives honest confidence intervals for flat directions."
+  },
+  "gutenkunst_2007_sloppy": {
+   "citation": "R. N. Gutenkunst et al., Universally sloppy parameter sensitivities in systems biology models, PLoS Computational Biology 3 (2007) e189.",
+   "doi": "10.1371/journal.pcbi.0030189",
+   "verified": true,
+   "used_by": [
+    "physics/experiment_design.py"
+   ],
+   "key_result": "Multi-parameter models generically show a wide singular-value spectrum: a few stiff combinations, many sloppy ones."
+  },
+  "bellman_astrom_1970_identifiability": {
+   "citation": "R. Bellman, K. J. Astrom, On structural identifiability, Mathematical Biosciences 7 (1970) 329-339.",
+   "doi": "10.1016/0025-5564(70)90132-X",
+   "verified": true,
+   "used_by": [
+    "physics/experiment_design.py"
+   ],
+   "key_result": "Founding definition of structural identifiability."
+  },
+  "duffie_beckman_2013": {
+   "citation": "J. A. Duffie, W. A. Beckman, Solar Engineering of Thermal Processes, 4th edition, Wiley (2013).",
+   "doi": "10.1002/9781118671603",
+   "verified": true,
+   "used_by": [
+    "physics/bifacial.py"
+   ],
+   "key_result": "View factors for tilted planes; standard albedo values for common ground surfaces."
+  },
+  "skoplaki_2009_temperature": {
+   "citation": "E. Skoplaki, J. A. Palyvos, On the temperature dependence of photovoltaic module electrical performance: a review of efficiency/power correlations, Solar Energy 83 (2009) 614-624.",
+   "doi": "10.1016/j.solener.2008.10.008",
+   "verified": true,
+   "used_by": [
+    "physics/bifacial.py"
+   ],
+   "key_result": "NOCT-based cell temperature model and linear power-temperature correction."
+  },
+  "xie_2025_ctm": {
+   "citation": "Z. Xie et al., 27%-efficiency silicon heterojunction cell with 98.6% cell-to-module ratio driving new momentum towards the 29.4% limit, Nature Communications 16 (2025).",
+   "doi": "10.1038/s41467-025-56521-6",
+   "verified": true,
+   "used_by": [
+    "physics/bifacial.py"
+   ],
+   "key_result": "Cell-to-module ratio benchmark of 98.6% for a high-efficiency SHJ module."
+  },
+  "iec_60904_1_2_bifacial": {
+   "citation": "IEC TS 60904-1-2, Photovoltaic devices - Part 1-2: Measurement of current-voltage characteristics of bifacial photovoltaic devices (2019).",
+   "doi": null,
+   "verified": true,
+   "used_by": [
+    "physics/bifacial.py",
+    "pages/12_Energy_Yield_and_Bifacial.py"
+   ],
+   "key_result": "Defines the bifaciality factor and the equivalent-irradiance test method."
+  },
+  "astm_g173": {
+   "citation": "ASTM G173-03(2020), Standard Tables for Reference Solar Spectral Irradiances: Direct Normal and Hemispherical on 37 degree Tilted Surface.",
+   "doi": "10.1520/G0173-03R20",
+   "verified": true,
+   "used_by": [
+    "physics/spectrum.py",
+    "physics/spectra_library.py"
+   ],
+   "key_result": "AM1.5G global tilt 1000.37 W/m2; AM1.5D direct 900.1 W/m2."
+  },
+  "astm_e490_am0": {
+   "citation": "ASTM E490-00a(2019), Standard Solar Constant and Zero Air Mass Solar Spectral Irradiance Tables.",
+   "doi": "10.1520/E0490-00AR19",
+   "verified": true,
+   "used_by": [
+    "physics/spectra_library.py"
+   ],
+   "key_result": "Solar constant 1366.1 W/m2 for AM0 space conditions."
+  },
+  "sze_ng_2007": {
+   "citation": "S. M. Sze, K. K. Ng, Physics of Semiconductor Devices, 3rd edition, Wiley (2007).",
+   "doi": "10.1002/0470068329",
+   "verified": true,
+   "used_by": [
+    "physics/observables.py"
+   ],
+   "key_result": "Mott-Schottky capacitance-voltage analysis; depletion electrostatics."
+  },
+  "marion_2017_bifacial_vf": {
+   "citation": "B. Marion, S. MacAlpine, C. Deline, A. Asgharzadeh, F. Toor, D. Riley, J. Stein, C. Hansen, A practical irradiance model for bifacial PV modules, 44th IEEE Photovoltaic Specialists Conference (2017) 1537-1542. NREL/CP-5J00-67847.",
+   "doi": null,
+   "url": "https://www.nrel.gov/docs/fy17osti/67847.pdf",
+   "verified": true,
+   "used_by": [
+    "physics/bifacial.py"
+   ],
+   "key_result": "Practical view-factor model for rear-side irradiance on bifacial modules; basis of NREL bifacialvf and of the view-factor approach used in PVsyst and SAM."
+  },
+  "hansen_2016_bifacial_models": {
+   "citation": "C. W. Hansen, J. S. Stein, C. Deline, S. MacAlpine, B. Marion, A. Asgharzadeh, F. Toor, Analysis of irradiance models for bifacial PV modules, 43rd IEEE Photovoltaic Specialists Conference (2016) 138-143. SAND2016-0803C.",
+   "doi": null,
+   "verified": true,
+   "used_by": [
+    "physics/bifacial.py"
+   ],
+   "key_result": "Comparison of bifacial irradiance model families; establishes the isotropic view-factor construction used here."
+  },
+  "vf_rt_validation_2024": {
+   "citation": "Modelling bifacial irradiance: step-by-step comparison and validation of view factor and ray tracing models, Applied Energy (2024).",
+   "doi": "10.1016/j.apenergy.2024.123715",
+   "verified": true,
+   "used_by": [
+    "physics/bifacial.py"
+   ],
+   "key_result": "Against NREL field measurements the view-factor model gives 20.9% rRMSE on rear plane-of-array irradiance and overestimates rear irradiance by 6.7% when structure shading is neglected, propagating to only 0.8% error in annual energy."
+  },
+  "martin_ruiz_2001_iam": {
+   "citation": "N. Martin, J. M. Ruiz, Calculation of the PV modules angular losses under field conditions by means of an analytical model, Solar Energy Materials and Solar Cells 70 (1) (2001) 25-38.",
+   "doi": "10.1016/S0927-0248(00)00408-6",
+   "verified": true,
+   "used_by": [
+    "physics/bifacial.py"
+   ],
+   "key_result": "Analytical incidence-angle modifier IAM(theta) = [1-exp(-cos theta/a_r)]/[1-exp(-1/a_r)], a_r typically 0.08-0.25 for flat-plate modules. Adopted by IEC 61853-2. Annual angular losses are 1-5% of yearly yield."
+  },
+  "iec_61853_low_irradiance": {
+   "citation": "IEC 61853-1, Photovoltaic (PV) module performance testing and energy rating - Part 1: Irradiance and temperature performance measurements and power rating (2011).",
+   "doi": null,
+   "verified": true,
+   "used_by": [
+    "physics/bifacial.py"
+   ],
+   "key_result": "Standard low-irradiance and temperature performance matrix; basis of the low-light efficiency roll-off applied here."
+  }
+ }
+}

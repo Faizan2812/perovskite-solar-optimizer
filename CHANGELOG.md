@@ -1,0 +1,107 @@
+# Changelog
+
+## 1.2.0 (2026-12-22)
+
+### Fixed
+- **Heterojunction density-of-states term in the Scharfetter-Gummel fluxes**
+  (`physics/dd_solver.py`). The Bernoulli arguments now include
+  Δln Nc (electrons) and Δln Nv (holes) between neighbouring nodes. Without
+  them, quasi-Fermi levels jumped by kT ln(N1/N2) at every interface where Nc
+  or Nv changes. On the ITO/TiO2/CsPbI3/CBTS/Au cell the jumps were 0.10 eV,
+  and a spurious dark current flowed at V = 0. Devices whose layers share Nc
+  and Nv are unaffected (identical results).
+- Effect on existing benchmarks, reported without re-tuning:
+  - SCAPS-reference suite (10 devices, generic stack, trap densities
+    calibrated before the fix): mean PCE error 11.9%, worst 19.7%
+    (previously 0.7% and 2.0%). `artifacts/benchmark_results.json` and
+    `BENCHMARK_REPORT.md` are regenerated, and keep the old value per device.
+  - CdTe baseline (constants calibrated before the fix): PCE error 4.5%
+    (previously 0.02%). The out-of-sample band C2 is still met.
+  - Certified devices 14/14, cross-tool 9/9, worked examples 22/22 and the
+    v2 validation 33/33 are unchanged.
+
+### Added
+- **Metal work-function contacts** in the drift-diffusion solver:
+  `contact_bc`, `metal_contact_bc` and `doped_fermi_work_function`, used
+  through `solve_dd(..., contacts=...)` and `jv_sweep(..., contacts=...)`.
+  The default stays ohmic. A metal contact at the doped Fermi level reproduces
+  the ohmic result exactly.
+- **Published Data Check** (`physics/published_validation.py`,
+  `pages/13_Published_Data_Check.py`):
+  - The nine CsPbI3 cells of Hossain et al., ACS Omega 7, 43210 (2022),
+    doi:10.1021/acsomega.2c05912, are rebuilt from the paper's own input
+    tables (`data/published_scaps_hossain2022.json`). The rebuild uses Au/ITO
+    work-function contacts, interface defects as S = σ·v_th·N, and light
+    through ITO and the ETL.
+  - The simulated cells are compared with the SCAPS-1D (Table 4) and wxAMPS
+    (Table 5) results with no parameter tuned. Against SCAPS-1D, 3 of 6
+    pass (Jsc ±2%, Voc ±20 mV, FF ±2 pts), and Voc agrees within 12 mV for
+    all 6.
+  - Thickness identifiability: the elasticities d ln O / d ln d, the
+    thickness score, and blind recovery of the absorber thickness from
+    Jsc, Voc and FF (spline table, grid pre-scan and bounded search). A
+    result at the edge of the search window is flagged, not reported as a
+    value. Users can enter their own measured triple.
+  - Live single-device runs, with the published contacts, interface defects
+    and illumination switchable one at a time.
+- `scripts/run_published_check.py` regenerates
+  `artifacts/published_check_hossain2022.json` in about 10 min.
+- `tests/test_published_validation.py` (16 tests): zero dark current and
+  flat majority quasi-Fermi levels across DOS steps (these fail without the
+  fix), the metal-to-ohmic contact reduction, data-file provenance, recovery
+  on synthetic tables, the D2 published cell, and a staleness check of the
+  stored result.
+
+## 1.1.0
+
+### Added
+
+**Experiment design (`physics/experiment_design.py`, `physics/observables.py`)**
+- Eight measurement modalities with cited physics and instrument-time costs
+- Elasticity matrix, Fisher information, D- and A-optimality criteria
+- Cramér-Rao lower bounds per parameter
+- Next-measurement recommendation ranked by information gain per hour
+- Greedy campaign planner under a time budget, audited against exhaustive search
+
+**Multipurpose illumination (`physics/spectra_library.py`)**
+- Seven spectra: AM1.5G, AM1.5D, AM0, three white LEDs (2700/4000/6500 K), fluorescent
+- CIE 1931 photopic response, illuminance, luminous efficacy of radiation
+- Detailed-balance limit and optimal bandgap per spectrum
+- Spectral mismatch factor; measured-spectrum ingest with validation
+- Explicit provenance classes: TABULATED / PARAMETRIC / MEASURED
+
+**Stability (`physics/degradation.py`)**
+- Nine ISOS protocol presets per the Khenkin consensus
+- Burn-in + Arrhenius intrinsic + Peck humidity + photo-degradation kinetics
+- T80 and Ts80 metrics; Arrhenius fitting with standard errors
+- Arrhenius × Peck acceleration factors
+- Identifiability analysis of the degradation kinetics themselves
+
+**Field performance (`physics/bifacial.py`)**
+- View-factor bifacial model with cited albedo library
+- Four-term cell-to-module decomposition
+- NOCT cell temperature; annual specific yield and performance ratio
+- LCOE with discounting and degradation; energy payback time
+
+**Reporting (`utils/reporting.py`)**
+- `ReportedValue` / `Report`: interval + verdict + provenance + citation
+- Thermodynamic guard rejecting super-detailed-balance efficiencies
+- Boundary-optimum guard reporting constraint findings as such
+
+**Interface**
+- Four new pages: Experiment Designer, Multipurpose PV, Stability & Degradation,
+  Energy Yield & Bifacial
+
+**Validation & data**
+- `scripts/run_v2_validation.py` — 27 checks against published values
+- `tests/test_v2_modules.py` — 36 tests
+- `data/v2_references.json` — 23 DOI-carrying verified references
+
+### Fixed
+- AM1.5G efficiencies were referenced to the truncated 1700 nm grid
+  (947.4 W/m²) rather than the certified ASTM total (1000.37 W/m²), inflating
+  every detailed-balance efficiency by 5.6%. Now referenced to the standard.
+- Detailed-balance limit used Green's fill-factor approximation; replaced with
+  exact maximum-power-point maximisation.
+- `np.trapz` removal under NumPy 2.x.
+- Deprecated `use_container_width` replaced with `width=` across all pages.

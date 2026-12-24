@@ -1,0 +1,306 @@
+{
+ "schema_version": 1,
+ "reference": {
+  "citation": "Hossain, Rubel, Toki, Alam, Rahman, Bencherif, ACS Omega 7, 43210-43230 (2022). Effect of Various Electron and Hole Transport Layers on the Performance of CsPbI3-Based Perovskite Solar Cells: A Numerical Investigation in DFT, SCAPS-1D, and wxAMPS Frameworks.",
+  "doi": "10.1021/acsomega.2c05912",
+  "url": "https://doi.org/10.1021/acsomega.2c05912",
+  "same_entry_as": "data/materials_database.json (_references)"
+ },
+ "what_these_values_are": "SCAPS-1D and wxAMPS SIMULATION outputs and their input parameters, as printed in the paper. They are not measurements.",
+ "tables_used": "Table 1 (ITO, ETLs, absorber), Table 2 (HTLs), Table 3 (interface defects), Table 4 (SCAPS-1D results), Table 5 (wxAMPS results), Section 3.2.1 (contact work functions), Section 3.2.2 (PCE of the Cu2O and CuSCN cells)",
+ "notes": [
+  "Table 5 lists 0.989 V for D4 where Table 4 lists 0.990 V; Table 4 is used.",
+  "Where the paper is silent the tool's database value is kept: capture cross-section 1e-15 cm2 with a mid-gap level, and each layer's Tauc absorption prefactor.",
+  "Interface defects enter as recombination velocities S = sigma * v_th * N with v_th = 1e7 cm/s."
+ ],
+ "contacts": {
+  "back_work_function_eV": 5.1,
+  "back_metal": "Au",
+  "front_work_function_eV": 4.0,
+  "front_contact": "ITO"
+ },
+ "illumination": "through ITO (500 nm) and the ETL",
+ "absorber_thickness_nm": 800.0,
+ "bulk_trap_density_all_layers_cm3": 1000000000000000.0,
+ "thermal_velocity_cm_s": 10000000.0,
+ "interface_defects": {
+  "density_cm2": 10000000000.0,
+  "etl_absorber": {
+   "sigma_n_cm2": 1e-17,
+   "sigma_p_cm2": 1e-18
+  },
+  "absorber_htl": {
+   "sigma_n_cm2": 1e-18,
+   "sigma_p_cm2": 1e-19
+  }
+ },
+ "layer_columns": [
+  "d_nm",
+  "Eg_eV",
+  "chi_eV",
+  "eps_r",
+  "Nc_cm3",
+  "Nv_cm3",
+  "mu_n_cm2Vs",
+  "mu_p_cm2Vs",
+  "doping_cm3"
+ ],
+ "window": {
+  "ITO": [
+   500,
+   3.5,
+   4.0,
+   9.0,
+   2.2e+18,
+   1.8e+19,
+   20,
+   10,
+   1e+21
+  ]
+ },
+ "etl": {
+  "TiO2": [
+   30,
+   3.2,
+   4.0,
+   9.0,
+   2e+18,
+   1.8e+19,
+   20,
+   10,
+   9e+16
+  ],
+  "PCBM": [
+   50,
+   2.0,
+   3.9,
+   3.9,
+   2.5e+21,
+   2.5e+21,
+   0.2,
+   0.2,
+   2.93e+17
+  ],
+  "ZnO": [
+   50,
+   3.3,
+   4.0,
+   9.0,
+   3.7e+18,
+   1.8e+19,
+   100,
+   25,
+   1e+18
+  ],
+  "C60": [
+   50,
+   1.7,
+   3.9,
+   4.2,
+   8e+19,
+   8e+19,
+   0.08,
+   0.0035,
+   1e+17
+  ],
+  "IGZO": [
+   30,
+   3.05,
+   4.16,
+   10.0,
+   5e+18,
+   5e+18,
+   15,
+   0.1,
+   1e+17
+  ],
+  "WS2": [
+   100,
+   1.8,
+   3.95,
+   13.6,
+   1e+18,
+   2.4e+19,
+   100,
+   100,
+   1e+18
+  ]
+ },
+ "htl": {
+  "CBTS": [
+   100,
+   1.9,
+   3.6,
+   5.4,
+   2.2e+18,
+   1.8e+19,
+   30,
+   10,
+   1e+18
+  ],
+  "Cu2O": [
+   50,
+   2.2,
+   3.4,
+   7.5,
+   2e+19,
+   1e+19,
+   200,
+   8600,
+   1e+18
+  ],
+  "CuSCN": [
+   50,
+   3.6,
+   1.7,
+   10.0,
+   2.2e+19,
+   1.8e+18,
+   100,
+   25,
+   1e+18
+  ],
+  "Spiro-OMeTAD": [
+   200,
+   3.0,
+   2.2,
+   3.0,
+   2.2e+18,
+   1.8e+19,
+   0.0021,
+   0.00216,
+   1e+18
+  ]
+ },
+ "absorber": {
+  "name": "CsPbI3",
+  "Eg": 1.694,
+  "chi": 3.95,
+  "eps": 6.0,
+  "Nc": 1.1e+20,
+  "Nv": 8.2e+20,
+  "mu_e": 25,
+  "mu_h": 25,
+  "doping": 1000000000000000.0,
+  "doping_type": "p",
+  "Nt": 1000000000000000.0
+ },
+ "result_columns": [
+  "Voc_V",
+  "Jsc_mA_cm2",
+  "FF_pct",
+  "PCE_pct"
+ ],
+ "devices": {
+  "D1": {
+   "etl": "PCBM",
+   "htl": "CBTS",
+   "scaps": [
+    0.994,
+    19.77,
+    85.04,
+    16.71
+   ],
+   "wxamps": [
+    1.0,
+    21.0,
+    84.51,
+    17.77
+   ]
+  },
+  "D2": {
+   "etl": "TiO2",
+   "htl": "CBTS",
+   "scaps": [
+    0.997,
+    21.07,
+    85.21,
+    17.9
+   ],
+   "wxamps": [
+    1.01,
+    22.97,
+    85.23,
+    19.75
+   ]
+  },
+  "D3": {
+   "etl": "ZnO",
+   "htl": "CBTS",
+   "scaps": [
+    0.997,
+    21.07,
+    85.03,
+    17.86
+   ],
+   "wxamps": [
+    1.0,
+    21.94,
+    84.66,
+    18.63
+   ]
+  },
+  "D4": {
+   "etl": "C60",
+   "htl": "CBTS",
+   "scaps": [
+    0.99,
+    17.25,
+    84.8,
+    14.47
+   ],
+   "wxamps": [
+    1.0,
+    21.22,
+    84.54,
+    17.97
+   ]
+  },
+  "D5": {
+   "etl": "IGZO",
+   "htl": "CBTS",
+   "scaps": [
+    0.995,
+    20.98,
+    85.13,
+    17.76
+   ],
+   "wxamps": [
+    1.0,
+    22.82,
+    84.65,
+    19.36
+   ]
+  },
+  "D6": {
+   "etl": "WS2",
+   "htl": "CBTS",
+   "scaps": [
+    0.997,
+    20.98,
+    85.22,
+    17.82
+   ],
+   "wxamps": [
+    1.0,
+    21.05,
+    84.55,
+    17.82
+   ]
+  },
+  "D8": {
+   "etl": "TiO2",
+   "htl": "Cu2O",
+   "pce_text": 17.64
+  },
+  "D9": {
+   "etl": "TiO2",
+   "htl": "CuSCN",
+   "pce_text": 17.81
+  },
+  "D10": {
+   "etl": "TiO2",
+   "htl": "Spiro-OMeTAD"
+  }
+ }
+}
