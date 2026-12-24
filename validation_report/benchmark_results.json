@@ -1,0 +1,88 @@
+{
+  "mean_pce_error_pct": 11.908486479196032,
+  "median_pce_error_pct": 12.047827018257426,
+  "worst_pce_error_pct": 19.698802636284675,
+  "convergence_rate": 1.0,
+  "devices": [
+    {
+      "id": "D1",
+      "stack": "CBTS/CsPbI3/PCBM",
+      "scaps_pce": 16.71,
+      "our_pce": 16.417797441992548,
+      "error_pct": 1.7486688091409526,
+      "converged": true
+    },
+    {
+      "id": "D2",
+      "stack": "CBTS/CsPbI3/TiO2",
+      "scaps_pce": 17.9,
+      "our_pce": 14.611544143923345,
+      "error_pct": 18.371261765791363,
+      "converged": true
+    },
+    {
+      "id": "D3",
+      "stack": "CBTS/CsPbI3/ZnO",
+      "scaps_pce": 17.86,
+      "our_pce": 15.775078220654565,
+      "error_pct": 11.673694173266707,
+      "converged": true
+    },
+    {
+      "id": "D4",
+      "stack": "CBTS/CsPbI3/C60",
+      "scaps_pce": 14.47,
+      "our_pce": 12.802387392929775,
+      "error_pct": 11.52462064319437,
+      "converged": true
+    },
+    {
+      "id": "D5",
+      "stack": "CBTS/CsPbI3/IGZO",
+      "scaps_pce": 17.76,
+      "our_pce": 14.972501089760716,
+      "error_pct": 15.695376746842825,
+      "converged": true
+    },
+    {
+      "id": "D6",
+      "stack": "CBTS/CsPbI3/WS2",
+      "scaps_pce": 17.82,
+      "our_pce": 14.309673370214071,
+      "error_pct": 19.698802636284675,
+      "converged": true
+    },
+    {
+      "id": "D7",
+      "stack": "CuI/Cs2SnI6/ZnO",
+      "scaps_pce": 14.65,
+      "our_pce": 14.697591400761253,
+      "error_pct": 0.3248559778925075,
+      "converged": true
+    },
+    {
+      "id": "D8",
+      "stack": "Cu2O/CsPbI3/TiO2",
+      "scaps_pce": 17.64,
+      "our_pce": 15.614360680340871,
+      "error_pct": 11.483216097840868,
+      "converged": true
+    },
+    {
+      "id": "D9",
+      "stack": "CuSCN/CsPbI3/TiO2",
+      "scaps_pce": 17.81,
+      "our_pce": 14.935037121226644,
+      "error_pct": 16.142408078457915,
+      "converged": true
+    },
+    {
+      "id": "D10",
+      "stack": "Spiro-OMeTAD/CsPbI3/TiO2",
+      "scaps_pce": 17.18,
+      "our_pce": 15.045907295493969,
+      "error_pct": 12.421959863248144,
+      "converged": true
+    }
+  ]
+}
