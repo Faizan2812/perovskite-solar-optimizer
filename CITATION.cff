@@ -28,8 +28,8 @@ abstract: >-
   mixed-variable optimizer benchmarked head-to-head against quasi-Newton,
   Levenberg-Marquardt-family, and PSO baselines. Validated against 10
   published SCAPS-1D devices (mean PCE error 11.9%), the Gloeckler-2003
-  CdTe baseline (0.0% PCE error), and 4 certified experimental cells, with
-  every material parameter carrying literature provenance (DOI, method,
+  CdTe baseline (4.5% PCE error), and 5 experimental perovskite cells, 2 of
+  them certified (mean PCE error 11.7%), with every material parameter carrying literature provenance (DOI, method,
   confidence tier) enforced by an automated audit.
 references:
   - type: article
