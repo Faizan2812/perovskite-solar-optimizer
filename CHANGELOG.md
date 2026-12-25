@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.2.1 (2026-12-25)
+
+### Fixed
+- **Target scaling in the Bayesian optimiser** (`ai/optimizer.py`). The
+  Gaussian process assumes targets with mean 0 and unit variance, but
+  efficiencies lie near 20 %, so the search was misled. Targets are now
+  standardised before the fit and predictions are transformed back.
+- Effect, measured on a four-variable perovskite design search with the
+  drift-diffusion solver (40 simulations, 5 repeats, distance from the best
+  known efficiency in percentage points): 1.2.0 optimiser 0.258, random search
+  0.148, 1.2.1 optimiser 0.038.
+- The physics solver and all validation results are unchanged.
+
+### Added
+- `tests/test_optimizer_scaling.py`, which fails with the 1.2.0 optimiser.
+
 ## 1.2.0 (2026-12-22)
 
 ### Fixed
