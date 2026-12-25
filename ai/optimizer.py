@@ -49,6 +49,8 @@ class GaussianProcessRegressor:
         self.y_train = None
         self.K_inv = None
         self.alpha_ = None
+        self.y_mean_ = 0.0
+        self.y_scale_ = 1.0
     
     def matern52_kernel(self, X1, X2):
         """Matern 5/2 kernel."""
@@ -60,7 +62,13 @@ class GaussianProcessRegressor:
     def fit(self, X, y):
         """Fit GPR to training data."""
         self.X_train = np.array(X, dtype=np.float64)
-        self.y_train = np.array(y, dtype=np.float64).ravel()
+        y = np.array(y, dtype=np.float64).ravel()
+        # The kernel assumes targets with mean 0 and unit variance. Efficiencies
+        # near 20 % violate this, so the targets are standardised before the fit
+        # and predictions are transformed back.
+        self.y_mean_ = float(y.mean())
+        self.y_scale_ = float(y.std()) or 1.0
+        self.y_train = (y - self.y_mean_) / self.y_scale_
         
         # Auto-tune length scale
         self.length_scale = np.std(self.X_train, axis=0) + 1e-6
@@ -82,12 +90,12 @@ class GaussianProcessRegressor:
             X = X.reshape(1, -1)
         
         K_star = self.matern52_kernel(X, self.X_train)
-        mean = K_star @ self.alpha_
+        mean = K_star @ self.alpha_ * self.y_scale_ + self.y_mean_
         
         if return_std:
             K_ss = self.matern52_kernel(X, X)
             var = np.diag(K_ss) - np.sum(K_star @ self.K_inv * K_star, axis=1)
-            std = np.sqrt(np.clip(var, 1e-10, None))
+            std = np.sqrt(np.clip(var, 1e-10, None)) * self.y_scale_
             return mean, std
         return mean
 
