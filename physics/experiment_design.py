@@ -7,6 +7,13 @@ question an experimentalist actually asks:
 
     "Which measurement should I run next, and what will it buy me?"
 
+SCOPE
+-----
+Planning only. The observables come from the simplified models of
+`physics.observables`, which overestimate the effect of mobility on the
+photocurrent. The scores of a light J-V curve for a given device come from the
+full solver in `physics.identifiability`.
+
 METHOD
 ------
 1. Elasticity. For every observable O_i in a candidate measurement set and

@@ -14,6 +14,7 @@ values. Nothing is a stub.
 
 | Module | Page | What it does |
 |---|---|---|
+| `physics/identifiability.py` | Experiment Designer | Tells you which properties a light J-V curve can determine, with the full solver |
 | `physics/experiment_design.py` | Experiment Designer | Tells you which measurement to run next, and what it buys |
 | `physics/observables.py` | (engine) | Eight measurement modalities beyond light J-V |
 | `physics/spectra_library.py` | Multipurpose PV | Indoor / space / concentrator illumination |
@@ -29,7 +30,18 @@ The identifiability paper proves a light J-V curve fixes only two of six
 material parameters, and that the remedy is a *different observable*. v2 makes
 that prescriptive.
 
-For any candidate measurement set it computes the elasticity matrix
+The first tab of the page, **Identifiability check (full solver)**, answers the
+question for one light J-V curve of a given stack. It runs 13 strictly
+converged drift-diffusion simulations (`physics/identifiability.py`,
+`physics/dd_strict.py`) and reproduces the scores of the identifiability study:
+band gap 2.63, thickness 0.27, trap density 0.068, mobility 0.060,
+permittivity 0.013 and doping 0.0001 for the 500 nm MAPbI3 reference cell.
+
+The other tabs plan further measurements with simplified models. These models
+overestimate the effect of mobility on the photocurrent, so their scores are
+planning estimates and do not replace the full-solver check.
+
+For any candidate measurement set the planner computes the elasticity matrix
 `S_ij = d ln O_i / d ln p_j`, the Fisher information `F = S^T S / sigma^2`, and
 reports:
 

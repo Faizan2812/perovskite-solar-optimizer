@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.3.0 (2026-12-26)
+
+### Added
+- **Identifiability check with the full solver** (`physics/identifiability.py`,
+  first tab of the Experiment Designer page). It calculates the score of six
+  absorber properties for a light J-V curve from 13 drift-diffusion simulations.
+- **Strictly converged solver** (`physics/dd_strict.py`). A voltage point is
+  accepted only when the current is uniform across the device to 1e-4 mA/cm2.
+  The discrete equations are those of `physics/dd_solver.py`, which is unchanged.
+- `tests/test_identifiability.py`, which checks the scores of three reference
+  designs.
+- `LICENSE` file (MIT, as already declared in `pyproject.toml`).
+
+### Changed
+- The planning tabs of the Experiment Designer page are now labelled as
+  simplified models, and they no longer give a verdict for a light J-V curve
+  alone. The simplified model gave mobility a score of 0.36 and the verdict
+  "recoverable" for a cell where the full solver gives 0.06.
+
 ## 1.2.1 (2026-12-25)
 
 ### Fixed
