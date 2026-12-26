@@ -14,6 +14,7 @@
 
     {
       "id": "saliba_2016_triple_cation",
+      "jv_values_checked": false,
       "citation": "M. Saliba et al., 'Cesium-containing triple cation perovskite solar cells: improved stability, reproducibility and high efficiency,' Energy Environ. Sci. 9, 1989 (2016)",
       "doi": "10.1039/C5EE03874J",
       "year": 2016,
@@ -49,6 +50,7 @@
 
     {
       "id": "jeon_2018_DM_fluorene_HTL",
+      "jv_values_checked": false,
       "citation": "N. J. Jeon et al., 'A fluorene-terminated hole-transporting material for highly efficient and stable perovskite solar cells,' Nat. Energy 3, 682 (2018)",
       "doi": "10.1038/s41560-018-0200-6",
       "year": 2018,
@@ -84,6 +86,7 @@
 
     {
       "id": "liu_2013_vapor_deposition",
+      "jv_values_checked": false,
       "citation": "M. Liu, M. B. Johnston, H. J. Snaith, 'Efficient planar heterojunction perovskite solar cells by vapour deposition,' Nature 501, 395 (2013)",
       "doi": "10.1038/nature12509",
       "year": 2013,
@@ -157,6 +160,7 @@
       "citation": "M. Kim et al., 'Methylammonium chloride induces intermediate phase stabilization for efficient perovskite solar cells,' Joule 3, 2179 (2019)",
       "doi": "10.1016/j.joule.2019.06.014",
       "source_confirmed": true,
+      "jv_values_checked": true,
       "source_note": "Checked against the paper on 2026-12-26: best cell (40 mol% MACl) 24.02%, 1.130 V, 25.92 mA cm-2, area 0.0804 cm2, certified 23.48%. The fill factor is calculated from these values, because the text does not state it. Earlier versions gave 24.4%, 1.144 V, 26.17 mA cm-2, 0.815 and an SnO2 layer. The layer thicknesses and the trap density are model inputs, because the main text does not give them.",
       "year": 2019,
       "architecture": "n-i-p mesoporous",
@@ -182,6 +186,108 @@
       },
       "certification": "Newport Corp. certified.",
       "accept_threshold_pct": {"PCE": 20, "Voc": 10, "Jsc": 15, "FF": 10}
+    },
+
+    {
+      "id": "yang_2015_intramolecular_exchange",
+      "citation": "W. S. Yang et al., 'High-performance photovoltaic perovskite layers fabricated through intramolecular exchange,' Science 348, 1234 (2015)",
+      "doi": "10.1126/science.aaa9272",
+      "year": 2015,
+      "architecture": "n-i-p mesoporous",
+      "stack_description": "FTO / TiO2 / FAPbI3-based / organic HTL / Au",
+      "stack": {
+        "htl": "Spiro-OMeTAD",
+        "absorber": "FAPbI3",
+        "etl": "TiO2",
+        "d_htl_nm": 180,
+        "d_abs_nm": 600,
+        "d_etl_nm": 30,
+        "Nt_cm3": 1e15,
+        "T_K": 300,
+        "composition_note": "The layer thicknesses and the trap density are assumed model inputs, not values from the paper."
+      },
+      "measured": {
+        "PCE_percent": 20.1,
+        "certified_PCE_percent": 20.1,
+        "Voc_V": 1.06,
+        "Jsc_mA_cm2": 24.7,
+        "FF_fraction": 0.77,
+        "conditions": "AM1.5G"
+      },
+      "jv_values_checked": false,
+      "source_note": "Voc, Jsc and FF have not been checked against the full paper. They do not affect the efficiency error.",
+      "accept_threshold_pct": {"PCE": 25, "Voc": 10, "Jsc": 20, "FF": 15},
+      "known_challenges_for_1D_solver": [
+        "The mesoporous TiO2 layer is modelled as a flat layer, and the organic HTL as Spiro-OMeTAD."
+      ]
+    },
+
+    {
+      "id": "yoo_2021_carrier_management",
+      "citation": "J. J. Yoo et al., 'Efficient perovskite solar cells via improved carrier management,' Nature 590, 587 (2021)",
+      "doi": "10.1038/s41586-021-03285-w",
+      "year": 2021,
+      "architecture": "n-i-p planar",
+      "stack_description": "FTO / SnO2 / FAPbI3-based / Spiro-OMeTAD / Au",
+      "stack": {
+        "htl": "Spiro-OMeTAD",
+        "absorber": "FAPbI3",
+        "etl": "SnO2",
+        "d_htl_nm": 180,
+        "d_abs_nm": 600,
+        "d_etl_nm": 30,
+        "Nt_cm3": 1e15,
+        "T_K": 300,
+        "composition_note": "The layer thicknesses and the trap density are assumed model inputs, not values from the paper."
+      },
+      "measured": {
+        "PCE_percent": 25.2,
+        "certified_PCE_percent": 25.2,
+        "Voc_V": 1.182,
+        "Jsc_mA_cm2": 25.4,
+        "FF_fraction": 0.84,
+        "conditions": "AM1.5G"
+      },
+      "jv_values_checked": false,
+      "source_note": "Voc, Jsc and FF have not been checked against the full paper. They do not affect the efficiency error.",
+      "accept_threshold_pct": {"PCE": 25, "Voc": 10, "Jsc": 20, "FF": 15},
+      "known_challenges_for_1D_solver": [
+        "The special SnO2 layer and the surface treatment are not in the model."
+      ]
+    },
+
+    {
+      "id": "min_2021_coherent_interlayer",
+      "citation": "H. Min et al., 'Perovskite solar cells with atomically coherent interlayers on SnO2 electrodes,' Nature 598, 444 (2021)",
+      "doi": "10.1038/s41586-021-03964-8",
+      "year": 2021,
+      "architecture": "n-i-p",
+      "stack_description": "FTO / SnO2 / FAPbI3-based / Spiro-OMeTAD / Au",
+      "stack": {
+        "htl": "Spiro-OMeTAD",
+        "absorber": "FAPbI3",
+        "etl": "SnO2",
+        "d_htl_nm": 180,
+        "d_abs_nm": 600,
+        "d_etl_nm": 30,
+        "Nt_cm3": 1e15,
+        "T_K": 300,
+        "composition_note": "The layer thicknesses and the trap density are assumed model inputs, not values from the paper."
+      },
+      "measured": {
+        "PCE_percent": 25.8,
+        "certified_PCE_percent": 25.5,
+        "Voc_V": 1.184,
+        "Jsc_mA_cm2": 25.83,
+        "FF_fraction": 0.84,
+        "conditions": "AM1.5G"
+      },
+      "jv_values_checked": false,
+      "source_note": "Voc, Jsc and FF have not been checked against the full paper. They do not affect the efficiency error.",
+      "accept_threshold_pct": {"PCE": 25, "Voc": 10, "Jsc": 20, "FF": 15},
+      "known_challenges_for_1D_solver": [
+        "The coherent interlayer between SnO2 and the perovskite is not in the model."
+      ]
     }
   ],
 

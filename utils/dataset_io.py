@@ -19,9 +19,9 @@ own synthetic physics samples. This module provides that pathway:
 
 2. `load_seed_dataset()` — a small, fully-cited seed dataset bundled with
    the repository (data/experimental_devices.csv): the 10 SCAPS reference
-   devices and 4 certified experimental cells already used by the
-   validation suite, each row carrying its DOI. Guarantees the dataset
-   pathway works out-of-the-box with traceable data only.
+   devices and the laboratory cells used by the validation suite, each row
+   carrying its DOI. One laboratory cell (MASnI3) has no confirmed source
+   and is marked UNCONFIRMED.
 
 3. `train_surrogate_on_dataset(df)` — trains the tool's from-scratch
    surrogates on any loaded dataset (features -> PCE) and reports held-out

@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3.3 (2026-12-26)
+
+### Changed
+- **One laboratory-cell comparison.** The script and the Benchmarks tab used two
+  different sets of four cells. Both now use the same seven cells: Saliba 2016,
+  Jeon 2018, Liu 2013, Kim 2019, Yang 2015, Yoo 2021 and Min 2021. The mean
+  efficiency error is 14.4% and the largest is 26.4% (Min 2021).
+- `scripts/run_experimental_benchmark.py` also updates the Benchmarks tab, and a
+  test checks that the two agree.
+- The Saliba 2016 cell on the tab was modelled as MAPbI3. It now uses FAPbI3, as
+  in the script, and its error is 11.1% (it was 13.8%).
+- Each cell states whether its measured Voc, Jsc and FF were checked against the
+  full paper. So far this is done only for Kim 2019.
+
 ## 1.3.2 (2026-12-26)
 
 ### Fixed

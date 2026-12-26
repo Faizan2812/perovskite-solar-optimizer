@@ -1,35 +1,35 @@
 {
   "summary": {
     "mode": "dd",
-    "n_total": 4,
-    "n_converged": 4,
-    "n_passed": 2,
+    "n_total": 7,
+    "n_converged": 7,
+    "n_passed": 3,
     "convergence_rate_pct": 100.0,
-    "pass_rate_pct": 50.0,
+    "pass_rate_pct": 42.857142857142854,
     "error_stats": {
       "PCE_pct": {
-        "mean": 11.16105450371955,
-        "median": 11.420197042806592,
-        "max": 18.13889473310822,
-        "p75": 13.350346846309238
+        "mean": 14.442384657036532,
+        "median": 11.754164217376244,
+        "max": 26.362644695700748,
+        "p75": 21.37413453221044
       },
       "Voc_pct": {
-        "mean": 6.985485135628482,
-        "median": 6.780061295512445,
-        "max": 11.438325809235126,
-        "p75": 10.747718476006053
+        "mean": 8.73102612351828,
+        "median": 10.517516031596362,
+        "max": 14.442868715512517,
+        "p75": 12.86821390257307
       },
       "Jsc_pct": {
-        "mean": 6.209518659216824,
-        "median": 5.58801433483475,
+        "mean": 6.830063627191251,
+        "median": 7.239481331762124,
         "max": 11.61078256403353,
-        "p75": 9.711490067695568
+        "p75": 9.678524738503693
       },
       "FF_pct": {
-        "mean": 9.912070225711936,
-        "median": 10.834453308435542,
-        "max": 15.350639609298206,
-        "p75": 11.997842757709046
+        "mean": 12.327703350907843,
+        "median": 10.880243807179326,
+        "max": 18.032391523494297,
+        "p75": 16.69151556639625
       }
     },
     "excluded": [
@@ -66,13 +66,14 @@
         "FF": 10
       },
       "passed": 0.0,
-      "runtime_s": 1.1237282752990723,
+      "runtime_s": 1.4398112297058105,
       "failure_reason": null,
       "known_challenges": [
         "Triple-cation composition not in the DB; parameter proxy introduces unknown bias.",
         "Measured area (0.16 cm^2) is larger than typical single-grain-dominated cells; grain boundary effects matter."
       ],
-      "source_confirmed": true
+      "source_confirmed": true,
+      "jv_values_checked": false
     },
     {
       "benchmark_id": "jeon_2018_DM_fluorene_HTL",
@@ -98,13 +99,14 @@
         "FF": 15
       },
       "passed": 0.0,
-      "runtime_s": 1.1263065338134766,
+      "runtime_s": 1.497323751449585,
       "failure_reason": null,
       "known_challenges": [
         "Mesoporous TiO2 scaffold is 3-D; 1-D model flattens it into an effective layer.",
         "DM HTL not in our database; Spiro-OMeTAD substitute."
       ],
-      "source_confirmed": true
+      "source_confirmed": true,
+      "jv_values_checked": false
     },
     {
       "benchmark_id": "liu_2013_vapor_deposition",
@@ -130,13 +132,14 @@
         "FF": 15
       },
       "passed": 1.0,
-      "runtime_s": 1.0603885650634766,
+      "runtime_s": 0.9544229507446289,
       "failure_reason": null,
       "known_challenges": [
         "Mixed halide (MAPbI3-xClx) proxied by pure MAPbI3.",
         "Vapor-deposited films have different defect profiles than solution-processed; Nt assumption may not match."
       ],
-      "source_confirmed": true
+      "source_confirmed": true,
+      "jv_values_checked": false
     },
     {
       "benchmark_id": "wang_2019_lead_free_MASnI3",
@@ -162,14 +165,15 @@
         "FF": 15
       },
       "passed": false,
-      "runtime_s": 1.7114624977111816,
+      "runtime_s": 1.6207020282745361,
       "failure_reason": null,
       "known_challenges": [
         "Sn perovskites oxidize in air; Sn4+ self-doping creates carrier densities > 1e17 cm-3.",
         "Current MASnI3 DB parameters are approximate.",
         "Expect larger error than for Pb analogs."
       ],
-      "source_confirmed": false
+      "source_confirmed": false,
+      "jv_values_checked": false
     },
     {
       "benchmark_id": "kim_2019_FAPbI3_MACl",
@@ -195,10 +199,107 @@
         "FF": 10
       },
       "passed": 1.0,
-      "runtime_s": 1.1464993953704834,
+      "runtime_s": 0.983586311340332,
       "failure_reason": null,
       "known_challenges": [],
-      "source_confirmed": true
+      "source_confirmed": true,
+      "jv_values_checked": true
+    },
+    {
+      "benchmark_id": "yang_2015_intramolecular_exchange",
+      "citation": "W. S. Yang et al., 'High-performance photovoltaic perovskite layers fabricated through intramolecular exchange,' Science 348, 1234 (2015)",
+      "doi": "10.1126/science.aaa9272",
+      "converged": true,
+      "measured_PCE": 20.1,
+      "predicted_PCE": 18.998428432969813,
+      "measured_Voc": 1.06,
+      "predicted_Voc": 1.0129967209266808,
+      "measured_Jsc": 24.7,
+      "predicted_Jsc": 27.23882825629851,
+      "measured_FF": 0.77,
+      "predicted_FF": 0.6885273817998071,
+      "error_PCE_pct": 5.480455557364119,
+      "error_Voc_pct": 4.434271610690495,
+      "error_Jsc_pct": 10.278656908091142,
+      "error_FF_pct": 10.58085950651856,
+      "accept_thresholds": {
+        "PCE": 25,
+        "Voc": 10,
+        "Jsc": 20,
+        "FF": 15
+      },
+      "passed": 1.0,
+      "runtime_s": 1.4264819622039795,
+      "failure_reason": null,
+      "known_challenges": [
+        "The mesoporous TiO2 layer is modelled as a flat layer, and the organic HTL as Spiro-OMeTAD."
+      ],
+      "source_confirmed": true,
+      "jv_values_checked": false
+    },
+    {
+      "benchmark_id": "yoo_2021_carrier_management",
+      "citation": "J. J. Yoo et al., 'Efficient perovskite solar cells via improved carrier management,' Nature 590, 587 (2021)",
+      "doi": "10.1038/s41586-021-03285-w",
+      "converged": true,
+      "measured_PCE": 25.2,
+      "predicted_PCE": 18.998437668509208,
+      "measured_Voc": 1.182,
+      "predicted_Voc": 1.0129964344083318,
+      "measured_Jsc": 25.4,
+      "predicted_Jsc": 27.238828258267578,
+      "measured_FF": 0.84,
+      "predicted_FF": 0.6885279112026479,
+      "error_PCE_pct": 24.60937433131266,
+      "error_Voc_pct": 14.298101995911013,
+      "error_Jsc_pct": 7.239481331762124,
+      "error_FF_pct": 18.032391523494297,
+      "accept_thresholds": {
+        "PCE": 25,
+        "Voc": 10,
+        "Jsc": 20,
+        "FF": 15
+      },
+      "passed": 0.0,
+      "runtime_s": 1.1466200351715088,
+      "failure_reason": null,
+      "known_challenges": [
+        "The special SnO2 layer and the surface treatment are not in the model."
+      ],
+      "source_confirmed": true,
+      "jv_values_checked": false
+    },
+    {
+      "benchmark_id": "min_2021_coherent_interlayer",
+      "citation": "H. Min et al., 'Perovskite solar cells with atomically coherent interlayers on SnO2 electrodes,' Nature 598, 444 (2021)",
+      "doi": "10.1038/s41586-021-03964-8",
+      "converged": true,
+      "measured_PCE": 25.8,
+      "predicted_PCE": 18.998437668509208,
+      "measured_Voc": 1.184,
+      "predicted_Voc": 1.0129964344083318,
+      "measured_Jsc": 25.83,
+      "predicted_Jsc": 27.238828258267578,
+      "measured_FF": 0.84,
+      "predicted_FF": 0.6885279112026479,
+      "error_PCE_pct": 26.362644695700748,
+      "error_Voc_pct": 14.442868715512517,
+      "error_Jsc_pct": 5.4542325136181935,
+      "error_FF_pct": 18.032391523494297,
+      "accept_thresholds": {
+        "PCE": 25,
+        "Voc": 10,
+        "Jsc": 20,
+        "FF": 15
+      },
+      "passed": false,
+      "runtime_s": 1.2808527946472168,
+      "failure_reason": null,
+      "known_challenges": [
+        "The coherent interlayer between SnO2 and the perovskite is not in the model."
+      ],
+      "source_confirmed": true,
+      "jv_values_checked": false
     }
   ]
 }

@@ -57,7 +57,7 @@ measurement. That's the second benchmark's job.
 
 ### What it tests
 
-For 4 fabricated, measured perovskite cells (champion cells), we:
+For 7 fabricated, measured perovskite cells (champion cells), we:
 1. Build the device stack as reported in the paper
 2. Run our DD solver with measured or reported material parameters
 3. Compare to the measured J-V metrics
@@ -110,12 +110,22 @@ Lead-free chalcogenide. Known hard case because the mobility is very
 asymmetric (53 cm²/Vs electrons, 0.03 cm²/Vs holes) and this produces a
 sharp J-V knee that 1D DD solvers often under-resolve. Expect 2-5% error.
 
-### Saliba 2016 / Jeon 2018 / Kim 2019 (experimental suite)
+### Laboratory cells (experimental suite)
 
-Best cells of 21.1%, 23.2% and 24.02%. The Jeon and Kim papers also report
-certified efficiencies of 22.6% and 23.48%. The current errors are 11.1%,
-18.1% and 3.7%. The Kim cell uses a trap density of 1e14 cm-3 and the others
-use 1e15 cm-3. With 1e15 for all cells the Kim error is 21.4%.
+| Cell | Measured PCE | Certified PCE in the paper | Our error |
+|------|--------------|----------------------------|-----------|
+| Saliba 2016 | 21.1% | - | 11.1% |
+| Jeon 2018 | 23.2% | 22.6% | 18.1% |
+| Liu 2013 | 15.4% | - | 11.8% |
+| Kim 2019 | 24.02% | 23.48% | 3.7% |
+| Yang 2015 | 20.1% | 20.1% | 5.5% |
+| Yoo 2021 | 25.2% | 25.2% | 24.6% |
+| Min 2021 | 25.8% | 25.5% | 26.4% |
+
+The mean error is 14.4%. The Kim cell uses a trap density of 1e14 cm-3 and the
+others use 1e15 cm-3. With 1e15 for all cells the Kim error is 21.4% and the
+mean is 17.0%. The last three cells use an assumed absorber thickness of 600 nm.
+Only the Kim values of Voc and Jsc have been checked against the full paper.
 
 ### MASnI3 cell (experimental, lead-free)
 

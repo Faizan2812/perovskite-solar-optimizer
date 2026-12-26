@@ -55,6 +55,7 @@ class ExperimentalResult:
     failure_reason: Optional[str] = None
     known_challenges: List[str] = field(default_factory=list)
     source_confirmed: bool = True
+    jv_values_checked: bool = False
 
 
 def _load_benchmarks() -> dict:
@@ -143,6 +144,7 @@ def _run_one(bm: dict, mode: str) -> ExperimentalResult:
             runtime_s=time.time() - t0,
             known_challenges=challenges,
             source_confirmed=bm.get("source_confirmed", True),
+            jv_values_checked=bm.get("jv_values_checked", False),
         )
 
     except Exception as e:
@@ -167,6 +169,7 @@ def _run_one(bm: dict, mode: str) -> ExperimentalResult:
             failure_reason=f"{type(e).__name__}: {e}",
             known_challenges=challenges,
             source_confirmed=bm.get("source_confirmed", True),
+            jv_values_checked=bm.get("jv_values_checked", False),
         )
 
 
@@ -250,6 +253,11 @@ def format_markdown_report(results, summary) -> str:
         if not r.source_confirmed:
             lines.append(f"Note: no published source is confirmed for {r.benchmark_id}. "
                          "It is not included in the summary below.")
+    unchecked = [r.benchmark_id for r in results if r.source_confirmed and not r.jv_values_checked]
+    if unchecked:
+        lines.append("")
+        lines.append("Note: the measured Voc, Jsc and FF of these cells have not been checked "
+                     f"against the full papers: {', '.join(unchecked)}.")
     lines.append("")
     lines.append("Summary (converged devices only):")
     lines.append(f"- PCE error mean {es['PCE_pct']['mean']:.1f}%, median {es['PCE_pct']['median']:.1f}%, max {es['PCE_pct']['max']:.1f}%")

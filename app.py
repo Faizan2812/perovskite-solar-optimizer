@@ -1488,7 +1488,7 @@ with tabs[8]:
 
             st.markdown(
                 "Benchmark against fabricated, measured cells. Every reference "
-                "has a DOI. Expected errors 15-30% because a 1D DD "
+                "has a DOI. Errors up to about 26% are found because a 1D DD "
                 "solver cannot capture 2D/3D effects, grain boundaries, or area "
                 "scaling."
             )
@@ -1552,7 +1552,7 @@ with tabs[8]:
                                          color="#dc2626" if is_cert else "#2563eb",
                                          symbol="star" if is_cert else "circle"),
                             text=subset["id"], textposition="top right",
-                            name="Certified" if is_cert else "Reported",
+                            name="Paper reports a certified value" if is_cert else "No certified value",
                         ))
                 fig.update_layout(
                     title="Parity plot: our DD vs measured PCE",
@@ -1574,7 +1574,7 @@ with tabs[8]:
                 fig.add_hline(y=summary["mean_pce_error_pct"], line_dash="dash",
                               line_color="#6b7280")
                 fig.update_layout(
-                    title="Per-device PCE error (red = NREL-certified)",
+                    title="Per-device PCE error (red = paper reports a certified value)",
                     xaxis_title="Device", yaxis_title="|ΔPCE| (%)",
                     height=400, margin=dict(l=60, r=20, t=50, b=50),
                 )
@@ -1587,7 +1587,7 @@ with tabs[8]:
             st.markdown("### 🔎 Verify each device — full parameter provenance")
             st.markdown(
                 "These are real fabricated cells. Our model parameters approximate "
-                "the actual device composition; PCE is under-predicted by 6-26%, which is "
+                "the actual device composition; PCE errors of 4-26% are "
                 "expected because 1D drift-diffusion cannot capture grain-boundary "
                 "and area-scaling losses."
             )
@@ -1601,7 +1601,7 @@ with tabs[8]:
                     cA.markdown(f"**Reference**: {dev['reference_text']}")
                     cA.markdown(f"**DOI**: [{dev['doi']}]({dev['url']})")
                     cB.markdown(f"**Modeling note**: {prov.get('modeling_note', '—')}")
-                    cB.markdown(f"**Certified**: {'✓ NREL-certified' if dev.get('certified') else 'No'}")
+                    cB.markdown(f"**Certified**: {'✓ The paper reports a certified value' if dev.get('certified') else 'No'}")
                     cC.metric("|ΔPCE|", f"{dev['pce_error_pct']:.1f}%")
 
                     st.markdown("---")

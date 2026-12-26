@@ -188,19 +188,19 @@ It doesn't tell you whether those parameters are fabricable.
 
 ### Experimental subtab
 
-- The subtab shows four stored cells (Saliba 2016, Yang 2015, Yoo 2021,
-  Min 2021) with a mean PCE error of 17.7% and a largest error of 26.4%
-- `scripts/run_experimental_benchmark.py` runs a second set: **4 fabricated
-  cells** from Saliba 2016, Jeon 2018, Liu 2013,
-  Kim 2019 (the Jeon and Kim papers also report a certified efficiency)
-- **Mean PCE error**: 11.2%, largest 18.1%, because a 1D solver cannot
+- **7 fabricated cells**: Saliba 2016, Jeon 2018, Liu 2013, Kim 2019,
+  Yang 2015, Yoo 2021 and Min 2021
+- **Mean PCE error**: 14.4%, largest 26.4%, because a 1D solver cannot
   capture 2D/3D effects
-- A fifth cell (MASnI3) has no confirmed source. It is listed but not averaged
+- `scripts/run_experimental_benchmark.py` repeats the comparison and updates
+  this subtab
+- One more cell (MASnI3) has no confirmed source. The script lists it but does
+  not average it
 
 **What you see**:
 - Summary metrics
 - Per-device table with certified flag
-- Parity plot showing certified (red star) vs reported (blue)
+- Parity plot, where a red star means that the paper reports a certified value
 - Per-device error bars
 
 **For publication**: both parity plots are the clearest visualization of

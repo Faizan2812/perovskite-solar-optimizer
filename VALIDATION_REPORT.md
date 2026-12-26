@@ -91,18 +91,11 @@ D8–D10 reference values: same Hossain paper, Figure 4(b) "TiO₂" panel.
 
 ---
 
-## Experimental benchmark (4 fabricated cells)
+## Experimental benchmark (7 fabricated cells)
 
-| ID | Reference                              | DOI                        | Measured | Our DD | Error |
-|----|----------------------------------------|----------------------------|----------|--------|-------|
-| E1 | Saliba 2016 EES                        | 10.1039/c5ee03874j         | 21.10%   | 18.20% | 13.8% |
-| E2 | Yang/Jeon 2015 Science (NREL-cert.)    | 10.1126/science.aaa9272    | 20.10%   | 18.88% | 6.1%  |
-| E3 | Yoo 2021 Nature 590 (NREL-cert. 25.2%) | 10.1038/s41586-021-03285-w | 25.20%   | 19.00% | 24.6% |
-| E4 | Min 2021 Nature 598 (cert. 25.5%)     | 10.1038/s41586-021-03964-8 | 25.80%   | 19.00% | 26.4% |
-
-3 of 4 are NREL-certified champion devices. Errors of 6–26% are within the
-documented 30% limit of 1D drift-diffusion vs. fabricated cells with grain
-boundaries, area-scaling losses, and engineered passivation.
+The mean PCE error is 14.4% and the largest is 26.4%. The per-device results are
+in `EXPERIMENTAL_BENCHMARK_REPORT.md`, which
+`scripts/run_experimental_benchmark.py` writes.
 
 ---
 
