@@ -8,13 +8,13 @@ Mode: `dd`  Converged 4/4  Passed 2/4
 | jeon_2018_DM_fluorene_HTL | 23.2 | 19.0 | 18.1 | 11.4 | 9.1 | 15.4 | no |
 | liu_2013_vapor_deposition | 15.4 | 17.2 | 11.8 | 2.9 | 2.1 | 10.8 | yes |
 | wang_2019_lead_free_MASnI3 | 7.5 | 12.7 | 69.0 | 68.5 | 41.4 | 28.9 | no |
-| kim_2019_FAPbI3_MACl | 24.4 | 23.1 | 5.2 | 4.2 | 1.1 | 2.0 | yes |
+| kim_2019_FAPbI3_MACl | 24.0 | 23.1 | 3.7 | 3.0 | 2.1 | 2.6 | yes |
 
 Note: no published source is confirmed for wang_2019_lead_free_MASnI3. It is not included in the summary below.
 
 Summary (converged devices only):
-- PCE error mean 11.5%, median 11.4%, max 18.1%
-- Voc error median 7.4%
+- PCE error mean 11.2%, median 11.4%, max 18.1%
+- Voc error median 6.8%
 - Jsc error median 5.6%
 - FF  error median 10.8%
 

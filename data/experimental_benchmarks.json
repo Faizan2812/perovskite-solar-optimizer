@@ -8,7 +8,7 @@
     "Passing or failing an experimental benchmark means something very different from passing a SCAPS benchmark. Interpret accordingly.",
     "Expected error is HIGHER than for SCAPS-SCAPS comparisons, typically 15-30% on PCE. That is because a 1-D solver cannot capture grain boundaries, pinholes, scalable-area losses, or encapsulation. The goal is not to match experiment exactly. The goal is to show that the solver produces physically reasonable predictions in the right neighborhood."
   ],
-  "last_updated": "2026-04-22",
+  "last_updated": "2026-12-26",
 
   "benchmarks": [
 
@@ -157,14 +157,14 @@
       "citation": "M. Kim et al., 'Methylammonium chloride induces intermediate phase stabilization for efficient perovskite solar cells,' Joule 3, 2179 (2019)",
       "doi": "10.1016/j.joule.2019.06.014",
       "source_confirmed": true,
-      "source_note": "The paper is confirmed and its abstract gives a certified efficiency of 23.48%. Earlier versions of this file gave 23.7%. The efficiency of 24.4%, Voc, Jsc and FF below have not been checked against the paper. Voc and FF are the same as in the jeon_2018 entry, so a copying error is possible.",
+      "source_note": "Checked against the paper on 2026-12-26: best cell (40 mol% MACl) 24.02%, 1.130 V, 25.92 mA cm-2, area 0.0804 cm2, certified 23.48%. The fill factor is calculated from these values, because the text does not state it. Earlier versions gave 24.4%, 1.144 V, 26.17 mA cm-2, 0.815 and an SnO2 layer. The layer thicknesses and the trap density are model inputs, because the main text does not give them.",
       "year": 2019,
-      "architecture": "n-i-p planar",
-      "stack_description": "FTO / SnO2 / FAPbI3 / Spiro-OMeTAD / Au",
+      "architecture": "n-i-p mesoporous",
+      "stack_description": "FTO / c-TiO2 / mp-TiO2 / FAPbI3 / PEAI / Spiro-OMeTAD / Au",
       "stack": {
         "htl": "Spiro-OMeTAD",
         "absorber": "FAPbI3",
-        "etl": "SnO2",
+        "etl": "TiO2",
         "d_htl_nm": 180,
         "d_abs_nm": 520,
         "d_etl_nm": 30,
@@ -172,13 +172,13 @@
         "T_K": 300
       },
       "measured": {
-        "PCE_percent": 24.4,
+        "PCE_percent": 24.02,
         "certified_PCE_percent": 23.48,
-        "Voc_V": 1.144,
-        "Jsc_mA_cm2": 26.17,
-        "FF_fraction": 0.815,
-        "cell_area_cm2": 0.094,
-        "conditions": "AM1.5G, certified by Newport"
+        "Voc_V": 1.130,
+        "Jsc_mA_cm2": 25.92,
+        "FF_fraction": 0.820,
+        "cell_area_cm2": 0.0804,
+        "conditions": "AM1.5G, 100 mW/cm^2, best cell measured by the authors, a certified value was obtained from Newport"
       },
       "certification": "Newport Corp. certified.",
       "accept_threshold_pct": {"PCE": 20, "Voc": 10, "Jsc": 15, "FF": 10}

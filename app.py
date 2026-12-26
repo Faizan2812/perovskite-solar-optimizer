@@ -1587,7 +1587,7 @@ with tabs[8]:
             st.markdown("### 🔎 Verify each device — full parameter provenance")
             st.markdown(
                 "These are real fabricated cells. Our model parameters approximate "
-                "the actual device composition; the 15-20% PCE over-prediction is "
+                "the actual device composition; PCE is under-predicted by 6-26%, which is "
                 "expected because 1D drift-diffusion cannot capture grain-boundary "
                 "and area-scaling losses."
             )

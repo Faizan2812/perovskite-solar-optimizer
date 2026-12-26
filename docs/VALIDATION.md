@@ -57,8 +57,7 @@ measurement. That's the second benchmark's job.
 
 ### What it tests
 
-For 4 fabricated, measured perovskite cells (including 2 NREL-certified
-champion cells), we:
+For 4 fabricated, measured perovskite cells (champion cells), we:
 1. Build the device stack as reported in the paper
 2. Run our DD solver with measured or reported material parameters
 3. Compare to the measured J-V metrics
@@ -113,14 +112,15 @@ sharp J-V knee that 1D DD solvers often under-resolve. Expect 2-5% error.
 
 ### Saliba 2016 / Jeon 2018 / Kim 2019 (experimental suite)
 
-NREL-certified 21.1% / 22.6% / 23.7% cells. Our model will get
-within 15-25% relative error. That is acceptable.
+Best cells of 21.1%, 23.2% and 24.02%. The Jeon and Kim papers also report
+certified efficiencies of 22.6% and 23.48%. The current errors are 11.1%,
+18.1% and 3.7%. The Kim cell uses a trap density of 1e14 cm-3 and the others
+use 1e15 cm-3. With 1e15 for all cells the Kim error is 21.4%.
 
-### Wang 2019 (experimental, lead-free)
+### MASnI3 cell (experimental, lead-free)
 
-Lead-free Sn-based device. Substantially lower PCE (6.36%) because of
-high hole doping from Sn²⁺ → Sn⁴⁺ oxidation. Hard to match precisely;
-15-30% error is acceptable.
+No published source is confirmed for this cell (recorded PCE 7.5%). It is
+simulated and listed, but it is not included in the averages.
 
 ---
 

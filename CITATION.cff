@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this tool in your research, please cite it as below."
 title: "Solar Cell Optimizer: an AI-driven open-source tool for design and optimization of solar cells"
-version: "1.3.1"
+version: "1.3.2"
 date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/Faizan2812/perovskite-solar-optimizer"
@@ -28,8 +28,8 @@ abstract: >-
   mixed-variable optimizer benchmarked head-to-head against quasi-Newton,
   Levenberg-Marquardt-family, and PSO baselines. Validated against 10
   published SCAPS-1D devices (mean PCE error 11.9%), the Gloeckler-2003
-  CdTe baseline (4.5% PCE error), and 4 experimental perovskite cells, 2 of
-  them certified (mean PCE error 11.5%), with every material parameter carrying recorded provenance (DOI, method,
+  CdTe baseline (4.5% PCE error), and 4 experimental perovskite cells
+  (mean PCE error 11.2%), with every material parameter carrying recorded provenance (DOI, method,
   confidence tier) enforced by an automated audit.
 references:
   - type: article

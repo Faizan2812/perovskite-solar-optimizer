@@ -439,12 +439,12 @@
   "summary": {
    "n_devices": 4,
    "mean_pce_error_pct": 17.7,
-   "median_pce_error_pct": 24.6,
-   "worst_pce_error_pct": 26.1,
-   "n_within_30pct": 2,
-   "n_total": 2,
+   "median_pce_error_pct": 19.2,
+   "worst_pce_error_pct": 26.4,
+   "n_within_30pct": 4,
+   "n_total": 4,
    "all_references_verified": true,
-   "interpretation_caveat": "1D DD solvers cannot capture 2D/3D effects, grain boundaries, pinholes, or area scaling. 15-20% errors against fabricated cells are expected and not a model failure.",
+   "interpretation_caveat": "1D DD solvers cannot capture 2D/3D effects, grain boundaries, pinholes, or area scaling. Errors of 6-26% against fabricated cells are expected and not a model failure.",
    "n_certified": 3
   },
   "devices": [
@@ -466,7 +466,7 @@
     "our_ff": 0.7086,
     "pce_error_pct": 13.8,
     "certified": false,
-    "note": "Stabilized 21.1% PCE reported. Triple-cation mixed-halide composition is approximated as MAPbI3 in our 1D model. Our DD over-predicts because it cannot capture grain-boundary recombination and area-scaling losses present in the fabricated cell.",
+    "note": "Stabilized 21.1% PCE reported. Triple-cation mixed-halide composition is approximated as MAPbI3 in our 1D model, which under-predicts the efficiency.",
     "provenance": {
      "how_to_verify": "Open the Database tab and look up the entries listed below. Then run the device in the DD Solver tab.",
      "absorber_db_key": "MAPbI3",
@@ -475,7 +475,7 @@
      "tco_layer": "ITO",
      "back_contact": "Au",
      "modeling_note": "Triple-cation Cs/MA/FA-PbI3 approximated as MAPbI3 in the 1D model.",
-     "reproduce_command": "python scripts/run_experimental_benchmark.py --device E1",
+     "reproduce_command": "python -c \"from physics.materials import *; from physics.device import simulate_iv_curve as f; print(f(HTL_DB['Spiro-OMeTAD'],PEROVSKITE_DB['MAPbI3'],ETL_DB['TiO2'],180,450,30,1e15,300,mode='dd')['PCE'])\"",
      "reproduce_in_app": "Open the \ud83d\udd2c DD Solver tab. Select the absorber/ETL/HTL listed above. Run J-V sweep."
     }
    },
@@ -506,7 +506,7 @@
      "tco_layer": "ITO",
      "back_contact": "Au",
      "modeling_note": "Mesoporous TiO2 approximated as planar TiO2 in the 1D model.",
-     "reproduce_command": "python scripts/run_experimental_benchmark.py --device E2",
+     "reproduce_command": "python -c \"from physics.materials import *; from physics.device import simulate_iv_curve as f; print(f(HTL_DB['Spiro-OMeTAD'],PEROVSKITE_DB['FAPbI3'],ETL_DB['TiO2'],180,500,30,1e15,300,mode='dd')['PCE'])\"",
      "reproduce_in_app": "Open the \ud83d\udd2c DD Solver tab. Select the absorber/ETL/HTL listed above. Run J-V sweep."
     }
    },
@@ -536,7 +536,7 @@
      "tco_layer": "FTO",
      "back_contact": "Au",
      "modeling_note": "KSCN passivation of grain boundaries is not modeled in 1D DD; this drives the under-prediction of Voc and FF in our simulation.",
-     "reproduce_command": "python scripts/run_experimental_benchmark.py --device E3",
+     "reproduce_command": "python -c \"from physics.materials import *; from physics.device import simulate_iv_curve as f; print(f(HTL_DB['Spiro-OMeTAD'],PEROVSKITE_DB['FAPbI3'],ETL_DB['SnO2'],180,600,30,1e15,300,mode='dd')['PCE'])\"",
      "reproduce_in_app": "Open the DD Solver tab; select FAPbI3/SnO2/Spiro-OMeTAD; run J-V sweep."
     },
     "note": "NREL-certified champion FAPbI3 device with KSCN passivation. Error of ~25% reflects the documented limit of 1D DD vs. fabricated cells with grain-boundary engineering."
@@ -549,7 +549,7 @@
     "url": "https://doi.org/10.1038/s41586-021-03964-8",
     "verified": true,
     "stack": "Spiro-OMeTAD / FAPbI3 / atomically-coherent SnO2",
-    "measured_pce": 25.7,
+    "measured_pce": 25.8,
     "our_pce": 19.0,
     "measured_voc": 1.184,
     "our_voc": 1.013,
@@ -557,7 +557,7 @@
     "our_jsc": 27.28,
     "measured_ff": 0.84,
     "our_ff": 0.688,
-    "pce_error_pct": 26.1,
+    "pce_error_pct": 26.4,
     "certified": true,
     "provenance": {
      "how_to_verify": "Open the Database tab and look up entries below.",
@@ -567,10 +567,10 @@
      "tco_layer": "FTO",
      "back_contact": "Au",
      "modeling_note": "Atomically coherent SnO2/FAPbI3 interface is approximated as standard band-aligned junction; this misses the engineered defect reduction reported in the paper.",
-     "reproduce_command": "python scripts/run_experimental_benchmark.py --device E4",
+     "reproduce_command": "python -c \"from physics.materials import *; from physics.device import simulate_iv_curve as f; print(f(HTL_DB['Spiro-OMeTAD'],PEROVSKITE_DB['FAPbI3'],ETL_DB['SnO2'],180,600,30,1e15,300,mode='dd')['PCE'])\"",
      "reproduce_in_app": "Open the DD Solver tab; select FAPbI3/SnO2/Spiro-OMeTAD."
     },
-    "note": "NREL-certified champion FAPbI3 device with atomically coherent SnO2 layer. Error 26% reflects the limit of 1D DD vs. interface-engineered cells."
+    "note": "FAPbI3 device with an atomically coherent SnO2 interlayer, PCE 25.8% (certified 25.5%). The interlayer is not part of the 1D model."
    }
   ]
  }

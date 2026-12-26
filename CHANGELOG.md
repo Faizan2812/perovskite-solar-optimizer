@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.3.2 (2026-12-26)
+
+### Fixed
+- **Kim 2019 laboratory cell corrected after a check against the paper**
+  (10.1016/j.joule.2019.06.014). The best cell has an efficiency of 24.02%,
+  1.130 V and 25.92 mA/cm2 on a mesoporous TiO2 layer, with an area of
+  0.0804 cm2. The file held 24.4%, 1.144 V, 26.17 mA/cm2 and an SnO2 layer.
+  The fill factor of 0.820 is calculated from these values.
+- The four laboratory cells now have a mean efficiency error of 11.2% (it was
+  11.5%). The largest error is still 18.1%.
+- The result depends on the assumed trap density. The Kim cell uses 1e14 cm-3
+  and the other three use 1e15 cm-3. With 1e15 for all four cells the mean
+  error is 15.6% and the largest is 21.4%.
+- The documentation no longer says that two of the simulated cells are
+  certified. The papers of Jeon and Kim report certified efficiencies (22.6%
+  and 23.48%) next to the best cells that are compared here.
+- **Stored laboratory cells on the Benchmarks tab.** The efficiency of the
+  Min 2021 cell is 25.8% (certified 25.5%), and the file held 25.7%. The number
+  of devices and the median in the summary were wrong and are corrected. The
+  commands that repeat the results now work. This set also contains the record
+  cells of Yoo 2021 and Min 2021, whose errors are 24.6% and 26.4%. The mean of
+  all seven different laboratory cells in the tool is 14.4%.
+
 ## 1.3.1 (2026-12-26)
 
 ### Fixed

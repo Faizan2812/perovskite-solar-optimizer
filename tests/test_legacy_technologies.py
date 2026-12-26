@@ -254,4 +254,4 @@ class TestPhase4:
         assert os.path.exists(os.path.join(ROOT, "pyproject.toml"))
         assert os.path.exists(os.path.join(ROOT, "CITATION.cff"))
         txt = open(os.path.join(ROOT, "pyproject.toml")).read()
-        assert 'version = "1.3.1"' in txt
+        assert 'version = "1.3.2"' in txt
