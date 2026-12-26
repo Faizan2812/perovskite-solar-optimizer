@@ -222,7 +222,7 @@ numbers are illustrative.
 | `physics/observables.py` reduced models | **PROMOTED toward Tier 2.** Now calibrated against 30 exact-solver runs: Jsc mean 6.8%, Voc mean 2.5% (was 25% / 9%). Constants declared in `CAL`, refit with `scripts/calibrate_observables.py`, bounds test-locked |
 | PARAMETRIC spectra (LED, fluorescent, AM0, AM1.5D) | Analytic shapes **tuned** to reproduce published aggregate properties (efficacy, lux conversion). Not measured traces |
 | Degradation default kinetics | Order-of-magnitude placeholders. T80 values are illustrative until calibrated on your own decay data |
-| Bifacial view factor | **PROMOTED to Tier 2.** Now the two-term construction of Marion et al. 2017 (NREL/CP-5J00-67847) with published accuracy: 20.9% rRMSE on rear POA, 0.8% impact on annual energy (doi:10.1016/j.apenergy.2024.123715) |
+| Bifacial view factor | **PROMOTED to Tier 2.** Now the two-term construction of Marion et al. 2017 (NREL/CP-5J00-67847) with published accuracy: 20.9% rRMSE on rear POA, 0.8% impact on annual energy (doi:10.1016/j.apenergy.2024.123574) |
 | `intensity_jsc` bimolecular term | Invented functional form with an arbitrary 0.05 coefficient |
 | Annual yield profile | Synthetic sinusoid, not TMY. PR ~0.89 is optimistic; real systems 0.75-0.85 because IAM, spectral, wiring and availability losses are absent |
 

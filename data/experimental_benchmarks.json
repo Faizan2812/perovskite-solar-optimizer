@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "description": "Experimental validation benchmarks for the drift-diffusion solver. Every entry is a fabricated, measured device from a peer-reviewed publication, with full stack specification and certification status.",
+  "description": "Experimental validation benchmarks for the drift-diffusion solver. Entries are fabricated, measured devices from peer-reviewed publications, with full stack specification and certification status. One entry (wang_2019_lead_free_MASnI3) has no confirmed source, see its source_note.",
   "notes": [
     "These are real cells, NOT SCAPS simulation outputs from other groups.",
     "The existing utils/benchmark.py compares the DD solver against 10 other-groups' SCAPS runs.",
@@ -117,8 +117,10 @@
 
     {
       "id": "wang_2019_lead_free_MASnI3",
-      "citation": "F. Wang et al., 'Stable lead-free tin halide perovskite solar cells,' ACS Energy Lett. 4, 222 (2019)",
-      "doi": "10.1021/acsenergylett.8b02281",
+      "citation": "SOURCE NOT CONFIRMED. MASnI3 cell, 7.5% efficiency",
+      "doi": "UNCONFIRMED",
+      "source_confirmed": false,
+      "source_note": "The DOI given in earlier versions (10.1021/acsenergylett.8b02281) does not exist, and no paper reporting these measured values was found. Do not cite this cell as published data.",
       "year": 2019,
       "architecture": "p-i-n inverted, lead-free",
       "stack_description": "ITO / PEDOT:PSS / MASnI3 / C60 / BCP / Ag",
@@ -154,6 +156,8 @@
       "id": "kim_2019_FAPbI3_MACl",
       "citation": "M. Kim et al., 'Methylammonium chloride induces intermediate phase stabilization for efficient perovskite solar cells,' Joule 3, 2179 (2019)",
       "doi": "10.1016/j.joule.2019.06.014",
+      "source_confirmed": true,
+      "source_note": "The paper is confirmed and its abstract gives a certified efficiency of 23.48%. Earlier versions of this file gave 23.7%. The efficiency of 24.4%, Voc, Jsc and FF below have not been checked against the paper. Voc and FF are the same as in the jeon_2018 entry, so a copying error is possible.",
       "year": 2019,
       "architecture": "n-i-p planar",
       "stack_description": "FTO / SnO2 / FAPbI3 / Spiro-OMeTAD / Au",
@@ -169,7 +173,7 @@
       },
       "measured": {
         "PCE_percent": 24.4,
-        "certified_PCE_percent": 23.7,
+        "certified_PCE_percent": 23.48,
         "Voc_V": 1.144,
         "Jsc_mA_cm2": 26.17,
         "FF_fraction": 0.815,

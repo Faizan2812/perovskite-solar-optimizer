@@ -1,5 +1,46 @@
 # Changelog
 
+## 1.3.1 (2026-12-26)
+
+### Fixed
+- **Wrong references corrected** after every DOI was compared with its Crossref
+  title.
+  - Correct DOI given for: Xie 2025, Ernst 2024 (view factor and ray tracing),
+    Wang 2024, dos Santos Rosa 2021, Im 2023, Steiner 2012, Euvrard 2021 and
+    Bi 2016. The authors of the 2020 indoor photovoltaics review are Hou et al.
+  - Values for MASnI3, FASnI3, CsSnI3, In2S3, SrCu2O2, PEDOT:PSS and the
+    electron affinity of MAPbI3 now cite papers that report them.
+- **Material values replaced.** 18 values had no confirmed source. 17 were
+  replaced by published values, and the CsSnI3 doping (1e17 cm-3) was kept
+  because Chung 2012 measured it. The FASnI3 absorption prefactor is derived
+  from a measured coefficient and is marked LOW.
+- **CsSnI3 mobilities corrected.** Chung 2012 measured a hole mobility of
+  585 cm2/Vs, and the database held 58. The electron value was an estimate
+  based on 58 and is now the published 1500 cm2/Vs.
+- Results for cells that contain these materials change.
+- **Laboratory-cell comparison.** The MASnI3 cell has no confirmed published
+  source, so it no longer enters the averages. It is still simulated and listed.
+  The four remaining cells have a mean error of 11.5% and a largest error of
+  18.1%. With the published MASnI3 values the removed cell has an error of
+  69.0%, and including it would give a mean of 23.0%.
+- `scripts/run_experimental_benchmark.py` runs again (it called a function that
+  does not exist).
+- The certified efficiency of the Kim 2019 cell is 23.48% (it was 23.7%).
+
+### Changed
+- The app no longer states that every reference is verified.
+
+- **Transport-layer values cited to Hossain 2022.** 13 values differ from the
+  tables in that paper. No number was changed.
+  - The electron affinity (2.05 eV) and both mobilities of Spiro-OMeTAD now cite
+    Srivastava 2024, which reports them. Schulz 2014 supports the hole level.
+  - The other 10 values (NiO, CuSCN, PEDOT:PSS, TiO2, ZnO and C60) are marked
+    LOW as model inputs without a confirmed source. `REFERENCE_AUDIT.md` lists
+    them.
+  - With the 2.2 eV of Hossain 2022 the scores of absorber mobility and trap
+    density in the baseline cell fall below the cutoff of 0.05. The band gap and
+    thickness scores change by less than 7%.
+
 ## 1.3.0 (2026-12-26)
 
 ### Added

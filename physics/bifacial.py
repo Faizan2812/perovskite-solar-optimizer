@@ -40,7 +40,7 @@ interconnection loss, and current mismatch between series cells.
     N. Klasen et al. / standard CTM analyses; see also
     Z. Xie et al., "27%-efficiency silicon heterojunction cell with 98.6%
     cell-to-module ratio", Nat. Commun. 16 (2025).
-    doi:10.1038/s41467-025-56521-6
+    doi:10.1038/s41467-025-64465-0
 
 TEMPERATURE
 -----------
@@ -145,7 +145,7 @@ VIEW_FACTOR_ACCURACY = dict(
     annual_energy_impact_pct=0.8,
     source=("Comparative validation of view-factor and ray-tracing bifacial "
             "models against NREL field measurements, Applied Energy (2024), "
-            "doi:10.1016/j.apenergy.2024.123715"),
+            "doi:10.1016/j.apenergy.2024.123574"),
 )
 
 

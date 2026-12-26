@@ -170,6 +170,8 @@ class TestDatasetIO:
         from utils.dataset_io import load_seed_dataset
         rows = load_seed_dataset()
         assert len(rows) >= 14
+        # One device has no confirmed paper and must stay visibly marked.
+        assert [r["PCE"] for r in rows if r["doi"] == "UNCONFIRMED"] == [7.5]
         for r in rows:
             assert r["doi"] and str(r["doi"]).strip() not in ("", "NA")
             assert 0 < r["PCE"] < 30 and 0 < r["FF"] <= 1.0
@@ -252,4 +254,4 @@ class TestPhase4:
         assert os.path.exists(os.path.join(ROOT, "pyproject.toml"))
         assert os.path.exists(os.path.join(ROOT, "CITATION.cff"))
         txt = open(os.path.join(ROOT, "pyproject.toml")).read()
-        assert 'version = "1.3.0"' in txt
+        assert 'version = "1.3.1"' in txt

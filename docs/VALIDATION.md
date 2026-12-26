@@ -57,7 +57,7 @@ measurement. That's the second benchmark's job.
 
 ### What it tests
 
-For 5 fabricated, measured perovskite cells (including 2 NREL-certified
+For 4 fabricated, measured perovskite cells (including 2 NREL-certified
 champion cells), we:
 1. Build the device stack as reported in the paper
 2. Run our DD solver with measured or reported material parameters

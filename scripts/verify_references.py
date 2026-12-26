@@ -129,11 +129,20 @@ def audit_all(network: bool = False) -> dict:
         "results": {},
     }
 
+    audit["unsourced"] = [
+        f"| {m} | {p} | {v['value']} | {v.get('notes', '')} |"
+        for c in ("absorbers", "etls", "htls") for m, x in db[c].items()
+        for p, v in x["parameters"].items()
+        if v.get("source") == "model_input_unsourced"]
+
     for ref_id, entry in sorted(refs.items()):
         if ref_id.startswith("_REMOVED"):
             continue
 
         audit["n_active"] += 1
+        if entry.get("type") == "model_input":
+            audit["n_active"] -= 1
+            continue
         doi = entry.get("doi", "")
         citation = entry.get("citation", "")
 
@@ -174,7 +183,7 @@ def write_markdown_report(audit: dict, outpath: Path) -> None:
         f"*Generated: {audit['timestamp']}*",
         "",
         "Audit of every reference cited in `data/materials_database.json`.",
-        "Every reference must have a verifiable DOI that resolves via doi.org.",
+        "A valid DOI format does not prove that the paper matches the citation.",
         "",
         "## Summary",
         "",
@@ -182,6 +191,14 @@ def write_markdown_report(audit: dict, outpath: Path) -> None:
         f"- **DOI format valid**: {audit['n_format_valid']}",
         f"- **Online resolves**: {audit['n_online_resolves']} (only checked with --network)",
         f"- **Failures**: {audit['n_failures']}",
+        "",
+        "## Values with no confirmed published source",
+        "",
+        "These model inputs are marked LOW in the database.",
+        "",
+        "| Material | Parameter | Value | Note |",
+        "|---|---|---|---|",
+        *audit.get("unsourced", []),
         "",
         "## Per-reference status",
         "",

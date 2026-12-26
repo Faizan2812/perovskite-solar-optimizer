@@ -54,6 +54,7 @@ class ExperimentalResult:
     runtime_s: float = 0.0
     failure_reason: Optional[str] = None
     known_challenges: List[str] = field(default_factory=list)
+    source_confirmed: bool = True
 
 
 def _load_benchmarks() -> dict:
@@ -141,6 +142,7 @@ def _run_one(bm: dict, mode: str) -> ExperimentalResult:
             passed=passed,
             runtime_s=time.time() - t0,
             known_challenges=challenges,
+            source_confirmed=bm.get("source_confirmed", True),
         )
 
     except Exception as e:
@@ -164,6 +166,7 @@ def _run_one(bm: dict, mode: str) -> ExperimentalResult:
             runtime_s=time.time() - t0,
             failure_reason=f"{type(e).__name__}: {e}",
             known_challenges=challenges,
+            source_confirmed=bm.get("source_confirmed", True),
         )
 
 
@@ -171,11 +174,14 @@ def run_experimental_benchmark(mode: str = "dd") -> tuple:
     """Run the full experimental benchmark suite.
 
     Returns (results, summary) where summary includes error distributions
-    and pass rates.
+    and pass rates. Cells whose published source is not confirmed are simulated
+    and returned, but they do not enter the averages. Their ids and errors are
+    listed under summary["excluded"].
     """
     db = _load_benchmarks()
     benchmarks = db.get("benchmarks", [])
-    results = [_run_one(bm, mode=mode) for bm in benchmarks]
+    all_results = [_run_one(bm, mode=mode) for bm in benchmarks]
+    results = [r for r in all_results if r.source_confirmed]
 
     converged = [r for r in results if r.converged]
     passed = [r for r in converged if r.passed]
@@ -204,12 +210,17 @@ def run_experimental_benchmark(mode: str = "dd") -> tuple:
             "Jsc_pct": stats([r.error_Jsc_pct for r in converged]),
             "FF_pct":  stats([r.error_FF_pct  for r in converged]),
         },
+        "excluded": [
+            {"id": r.benchmark_id, "error_PCE_pct": r.error_PCE_pct,
+             "reason": "no published source is confirmed"}
+            for r in all_results if not r.source_confirmed
+        ],
         "failures": [
             {"id": r.benchmark_id, "reason": r.failure_reason}
             for r in results if r.failure_reason
         ],
     }
-    return results, summary
+    return all_results, summary
 
 
 def format_markdown_report(results, summary) -> str:
@@ -235,8 +246,13 @@ def format_markdown_report(results, summary) -> str:
             lines.append(f"| {r.benchmark_id} | {r.measured_PCE:.1f} | FAIL | - | - | - | - | no |")
     lines.append("")
     es = summary["error_stats"]
+    for r in results:
+        if not r.source_confirmed:
+            lines.append(f"Note: no published source is confirmed for {r.benchmark_id}. "
+                         "It is not included in the summary below.")
+    lines.append("")
     lines.append("Summary (converged devices only):")
-    lines.append(f"- PCE error median {es['PCE_pct']['median']:.1f}%, max {es['PCE_pct']['max']:.1f}%")
+    lines.append(f"- PCE error mean {es['PCE_pct']['mean']:.1f}%, median {es['PCE_pct']['median']:.1f}%, max {es['PCE_pct']['max']:.1f}%")
     lines.append(f"- Voc error median {es['Voc_pct']['median']:.1f}%")
     lines.append(f"- Jsc error median {es['Jsc_pct']['median']:.1f}%")
     lines.append(f"- FF  error median {es['FF_pct']['median']:.1f}%")

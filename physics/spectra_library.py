@@ -29,7 +29,7 @@ KEY LITERATURE
         limit for indoor photovoltaics", J. Mater. Chem. A 8 (2020) 1574-1592.
         doi:10.1039/C9TA11894B
         -> Eg 1.82-1.96 eV gives limiting PCE 51-57% under indoor illumination.
-[IPV-2] Y. Cui et al. / I. Mathews et al., "Indoor application of emerging
+[IPV-2] X. Hou et al., "Indoor application of emerging
         photovoltaics - progress, challenges and perspectives",
         J. Mater. Chem. A 8 (2020) 21503. doi:10.1039/D0TA06950G
         -> optimal Eg ~1.9 eV indoors vs 1.1-1.4 eV under AM1.5G.
@@ -292,7 +292,7 @@ def _white_led(cct_K: float = 4000.0) -> Spectrum:
         provenance="PARAMETRIC",
         citation=("Phosphor-converted white-LED spectral shape following the indoor-PV "
                   "reviews: Xue et al. J. Mater. Chem. A 8 (2020) 1574 and "
-                  "Mathews et al. J. Mater. Chem. A 8 (2020) 21503"),
+                  "Hou et al. J. Mater. Chem. A 8 (2020) 21503"),
         doi="10.1039/C9TA11894B",
         notes=("Analytic InGaN-pump + phosphor model, NOT a measured trace. "
                "Luminous efficacy of radiation is 350-380 lm/W across 2700-6500 K, "
@@ -324,7 +324,7 @@ def _fluorescent() -> Spectrum:
         irradiance=E,
         provenance="PARAMETRIC",
         citation=("Tri-phosphor fluorescent spectral structure (Hg lines + rare-earth "
-                  "bands) per indoor-PV reviews: Mathews et al. J. Mater. Chem. A 8 "
+                  "bands) per indoor-PV reviews: Hou et al. J. Mater. Chem. A 8 "
                   "(2020) 21503"),
         doi="10.1039/D0TA06950G",
         notes="Analytic line+band model, NOT a measured trace.",

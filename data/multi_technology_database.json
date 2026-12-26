@@ -81,8 +81,8 @@
    "verified": true
   },
   "wang_2024_natcomm": {
-   "citation": "G. Wang et al., '27.09%-efficiency silicon heterojunction back contact solar cell and going beyond', Nat. Commun. 15 (2024)",
-   "doi": "10.1038/s41467-024-47455-6",
+   "citation": "G. Wang et al., '27.09%-efficiency silicon heterojunction back contact solar cell and going beyond', Nat. Commun. 15, 8931 (2024)",
+   "doi": "10.1038/s41467-024-53275-5",
    "used_for": "Context: current certified HBC frontier for c-Si",
    "confidence": "MEDIUM",
    "verified": false
@@ -222,15 +222,15 @@
    "verified": false
   },
   "rosa_2021_solener": {
-   "citation": "E. H. S. Rosa et al., 'Simulation of organic solar cells power conversion efficiency', Sol. Energy 221 (2021)",
-   "doi": "10.1016/j.solener.2021.04.041",
+   "citation": "dos Santos Rosa et al., 'Simulation of organic solar cells power conversion efficiency', Sol. Energy 221, 483 (2021)",
+   "doi": "10.1016/j.solener.2021.04.016",
    "used_for": "Published TMM-vs-experiment accuracy band (~16% average) contextualizing this tool's <=5% deviations",
    "confidence": "MEDIUM",
    "verified": true
   },
   "im_2023_molecules": {
-   "citation": "C. Im et al., 'Spatial Balance of Photogenerated Charge Carriers in Active Layers of Polymer Solar Cells', Molecules 28, 2985 (2023)",
-   "doi": "10.3390/molecules28072985",
+   "citation": "C. Im et al., 'Spatial Balance of Photogenerated Charge Carriers in Active Layers of Polymer Solar Cells', Molecules 28, 5823 (2023)",
+   "doi": "10.3390/molecules28155823",
    "used_for": "NFA-blend TMM thickness study: PCE maximum near ~100 nm",
    "confidence": "MEDIUM",
    "verified": true
@@ -296,8 +296,8 @@
    "verified_on": "2026-07-15 (Consensus: exact match, 2570 citations)"
   },
   "steiner_2012_apl": {
-   "citation": "Steiner, M. A. & Geisz, J. F., Non-linear luminescent coupling in series-connected multijunction solar cells, Applied Physics Letters 101, 073912 (2012)",
-   "doi": "10.1063/1.4753823",
+   "citation": "Steiner, M. A. & Geisz, J. F., Non-linear luminescent coupling in series-connected multijunction solar cells, Applied Physics Letters 100, 251106 (2012)",
+   "doi": "10.1063/1.4729827",
    "used_for": "Luminescent-coupling formulation in physics/tandem.py: coupled current proportional to the luminescent junction's excess recombination (J_gen - J)",
    "confidence": "HIGH",
    "verified": true,

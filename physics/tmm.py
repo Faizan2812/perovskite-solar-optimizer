@@ -24,8 +24,8 @@ scripts/run_cross_tool_validation.py verifies it against:
   * the published interference oscillation of Jsc vs active-layer
     thickness in P3HT:PCBM (first optical maximum ~70-90 nm, second
     ~200-250 nm; Sievers 2006, Kotlarski 2008, Monestier 2007)
-  * the ~100 nm optimum of NFA blends (Im et al., Molecules 28, 2985
-    (2023), DOI 10.3390/molecules28072985)
+  * the ~100 nm optimum of NFA blends (Im et al., Molecules 28, 5823
+    (2023), DOI 10.3390/molecules28155823)
 What TMM (and Lumerical STACK) does NOT cover: textured / nanostructured
 (2-D/3-D) light trapping — that needs full FDTD and is outside this
 tool's 1-D scope; stated in docs/CROSS_TOOL_VALIDATION.md.

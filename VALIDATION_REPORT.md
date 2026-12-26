@@ -3,8 +3,8 @@
 ## Summary
 
 Every reference value (PCE, Voc, Jsc, FF) in `artifacts/benchmark_results.json`
-has been validated against its cited peer-reviewed primary source. Every DOI
-has been verified at `doi.org`. The "Our PCE" column is the actual output of
+is listed with its cited source. Reference corrections made in version 1.3.1
+are listed in `CHANGELOG.md`. The "Our PCE" column is the actual output of
 running `scripts/run_benchmark.py` against `data/materials_database.json`.
 
 | Suite                          | Devices | Mean error | Worst error |
@@ -122,22 +122,22 @@ boundaries, area-scaling losses, and engineered passivation.
 | MEDIUM | 250   | 86%      |
 | LOW    | 0     | **0%**   |
 
-Every parameter has `value`, `source`, and `confidence` fields. Sources resolve to verified DOIs in the `_references` block (38 active references).
+Every parameter has `value`, `source`, and `confidence` fields. Since version 1.3.1, the values that had no confirmed source have been replaced, see `CHANGELOG.md`. The table above predates that change.
 
 ---
 
 ## Recent changes
 
 1. **0 LOW-confidence parameters** (down from 7).
-   - CsSnI₃ mobilities corrected (was 585 cm²/Vs — wrong by ~10×) using **Chung 2012 J. Am. Chem. Soc.** Hall measurement.
+   - CsSnI₃ hole mobility is 585 cm²/Vs, as measured by Hall effect in **Chung 2012 J. Am. Chem. Soc.** An earlier version of this report wrongly called that value an error.
    - MAPbI₃, MAPbBr₃ defect/doping values upgraded to MEDIUM with explicit literature ranges (Saidaminov 2015, Euvrard 2021).
    - 2PACz mobilities re-sourced to Magomedov 2018 with explicit "SAM thickness ill-defined" caveat.
 
-2. **+7 new materials** (25 → 32) all from verified DOIs:
+2. **+7 new materials** (25 → 32) (sources corrected in 1.3.1):
    - Wide-gap perovskite (1.68 eV) for tandems (Yoo 2021, Min 2021)
-   - In₂S₃ ETL (Hadi 2020)
+   - In₂S₃ ETL (Alam 2020, in part)
    - CuSbS₂, V₂O₅, P₃HT, CFTS HTLs (Hossain 2022 Table 2)
-   - SrCu₂O₂ HTL (Haider 2018)
+   - SrCu₂O₂ HTL (Noman 2023, in part)
 
 3. **+3 SCAPS-reference benchmark devices** (D8–D10) as out-of-sample test set.
 4. **+2 NREL-certified experimental benchmarks** (E3 Yoo 2021, E4 Min 2021).

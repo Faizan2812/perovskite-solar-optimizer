@@ -1,0 +1,204 @@
+{
+  "summary": {
+    "mode": "dd",
+    "n_total": 4,
+    "n_converged": 4,
+    "n_passed": 2,
+    "convergence_rate_pct": 100.0,
+    "pass_rate_pct": 50.0,
+    "error_stats": {
+      "PCE_pct": {
+        "mean": 11.536121584159426,
+        "median": 11.420197042806592,
+        "max": 18.13889473310822,
+        "p75": 13.350346846309238
+      },
+      "Voc_pct": {
+        "mean": 7.282124407222772,
+        "median": 7.373339838701024,
+        "max": 11.438325809235126,
+        "p75": 10.747718476006053
+      },
+      "Jsc_pct": {
+        "mean": 5.965796649335669,
+        "median": 5.58801433483475,
+        "max": 11.61078256403353,
+        "p75": 9.711490067695568
+      },
+      "FF_pct": {
+        "mean": 9.762715522685781,
+        "median": 10.834453308435542,
+        "max": 15.350639609298206,
+        "p75": 11.997842757709046
+      }
+    },
+    "excluded": [
+      {
+        "id": "wang_2019_lead_free_MASnI3",
+        "error_PCE_pct": 68.97890493772964,
+        "reason": "no published source is confirmed"
+      }
+    ],
+    "failures": []
+  },
+  "results": [
+    {
+      "benchmark_id": "saliba_2016_triple_cation",
+      "citation": "M. Saliba et al., 'Cesium-containing triple cation perovskite solar cells: improved stability, reproducibility and high efficiency,' Energy Environ. Sci. 9, 1989 (2016)",
+      "doi": "10.1039/C5EE03874J",
+      "converged": true,
+      "measured_PCE": 21.1,
+      "predicted_PCE": 18.760805497802007,
+      "measured_Voc": 1.147,
+      "predicted_Voc": 1.0263640911175897,
+      "measured_Jsc": 22.8,
+      "predicted_Jsc": 25.447258424599646,
+      "measured_FF": 0.806,
+      "predicted_FF": 0.7183052349141347,
+      "error_PCE_pct": 11.08622986823694,
+      "error_Voc_pct": 10.517516031596362,
+      "error_Jsc_pct": 11.61078256403353,
+      "error_FF_pct": 10.880243807179326,
+      "accept_thresholds": {
+        "PCE": 25,
+        "Voc": 10,
+        "Jsc": 20,
+        "FF": 10
+      },
+      "passed": 0.0,
+      "runtime_s": 1.7021217346191406,
+      "failure_reason": null,
+      "known_challenges": [
+        "Triple-cation composition not in the DB; parameter proxy introduces unknown bias.",
+        "Measured area (0.16 cm^2) is larger than typical single-grain-dominated cells; grain boundary effects matter."
+      ],
+      "source_confirmed": true
+    },
+    {
+      "benchmark_id": "jeon_2018_DM_fluorene_HTL",
+      "citation": "N. J. Jeon et al., 'A fluorene-terminated hole-transporting material for highly efficient and stable perovskite solar cells,' Nat. Energy 3, 682 (2018)",
+      "doi": "10.1038/s41560-018-0200-6",
+      "converged": true,
+      "measured_PCE": 23.2,
+      "predicted_PCE": 18.991776421918892,
+      "measured_Voc": 1.144,
+      "predicted_Voc": 1.01314555274235,
+      "measured_Jsc": 24.91,
+      "predicted_Jsc": 27.171427588917037,
+      "measured_FF": 0.815,
+      "predicted_FF": 0.6898922871842196,
+      "error_PCE_pct": 18.13889473310822,
+      "error_Voc_pct": 11.438325809235126,
+      "error_Jsc_pct": 9.078392568916247,
+      "error_FF_pct": 15.350639609298206,
+      "accept_thresholds": {
+        "PCE": 25,
+        "Voc": 10,
+        "Jsc": 20,
+        "FF": 15
+      },
+      "passed": 0.0,
+      "runtime_s": 1.759464979171753,
+      "failure_reason": null,
+      "known_challenges": [
+        "Mesoporous TiO2 scaffold is 3-D; 1-D model flattens it into an effective layer.",
+        "DM HTL not in our database; Spiro-OMeTAD substitute."
+      ],
+      "source_confirmed": true
+    },
+    {
+      "benchmark_id": "liu_2013_vapor_deposition",
+      "citation": "M. Liu, M. B. Johnston, H. J. Snaith, 'Efficient planar heterojunction perovskite solar cells by vapour deposition,' Nature 501, 395 (2013)",
+      "doi": "10.1038/nature12509",
+      "converged": true,
+      "measured_PCE": 15.4,
+      "predicted_PCE": 17.210141289475942,
+      "measured_Voc": 1.07,
+      "predicted_Voc": 1.101495365922117,
+      "measured_Jsc": 21.5,
+      "predicted_Jsc": 21.04900823833805,
+      "measured_FF": 0.67,
+      "predicted_FF": 0.7422840408249348,
+      "error_PCE_pct": 11.754164217376244,
+      "error_Voc_pct": 2.943492142253914,
+      "error_Jsc_pct": 2.0976361007532542,
+      "error_FF_pct": 10.788662809691758,
+      "accept_thresholds": {
+        "PCE": 25,
+        "Voc": 10,
+        "Jsc": 15,
+        "FF": 15
+      },
+      "passed": 1.0,
+      "runtime_s": 1.3082613945007324,
+      "failure_reason": null,
+      "known_challenges": [
+        "Mixed halide (MAPbI3-xClx) proxied by pure MAPbI3.",
+        "Vapor-deposited films have different defect profiles than solution-processed; Nt assumption may not match."
+      ],
+      "source_confirmed": true
+    },
+    {
+      "benchmark_id": "wang_2019_lead_free_MASnI3",
+      "citation": "SOURCE NOT CONFIRMED. MASnI3 cell, 7.5% efficiency",
+      "doi": "UNCONFIRMED",
+      "converged": true,
+      "measured_PCE": 7.5,
+      "predicted_PCE": 12.673417870329724,
+      "measured_Voc": 0.57,
+      "predicted_Voc": 0.9606731250011732,
+      "measured_Jsc": 21.5,
+      "predicted_Jsc": 30.410251287094145,
+      "measured_FF": 0.61,
+      "predicted_FF": 0.4338085471641899,
+      "error_PCE_pct": 68.97890493772964,
+      "error_Voc_pct": 68.53914473704795,
+      "error_Jsc_pct": 41.44302924229835,
+      "error_FF_pct": 28.883844727181987,
+      "accept_thresholds": {
+        "PCE": 30,
+        "Voc": 15,
+        "Jsc": 15,
+        "FF": 15
+      },
+      "passed": false,
+      "runtime_s": 2.2508251667022705,
+      "failure_reason": null,
+      "known_challenges": [
+        "Sn perovskites oxidize in air; Sn4+ self-doping creates carrier densities > 1e17 cm-3.",
+        "Current MASnI3 DB parameters are approximate.",
+        "Expect larger error than for Pb analogs."
+      ],
+      "source_confirmed": false
+    },
+    {
+      "benchmark_id": "kim_2019_FAPbI3_MACl",
+      "citation": "M. Kim et al., 'Methylammonium chloride induces intermediate phase stabilization for efficient perovskite solar cells,' Joule 3, 2179 (2019)",
+      "doi": "10.1016/j.joule.2019.06.014",
+      "converged": true,
+      "measured_PCE": 24.4,
+      "predicted_PCE": 23.13969180562842,
+      "measured_Voc": 1.144,
+      "predicted_Voc": 1.0956183678919829,
+      "measured_Jsc": 26.17,
+      "predicted_Jsc": 26.451687432664496,
+      "measured_FF": 0.815,
+      "predicted_FF": 0.7984447757037232,
+      "error_PCE_pct": 5.165197517916306,
+      "error_Voc_pct": 4.229163645805686,
+      "error_Jsc_pct": 1.0763753636396418,
+      "error_FF_pct": 2.031315864573836,
+      "accept_thresholds": {
+        "PCE": 20,
+        "Voc": 10,
+        "Jsc": 15,
+        "FF": 10
+      },
+      "passed": 1.0,
+      "runtime_s": 1.30173921585083,
+      "failure_reason": null,
+      "known_challenges": [],
+      "source_confirmed": true
+    }
+  ]
+}

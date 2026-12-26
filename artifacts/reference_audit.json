@@ -1,10 +1,24 @@
 {
-  "timestamp": "2026-04-28 08:14:43 UTC",
-  "n_active": 29,
-  "n_format_valid": 29,
+  "timestamp": "2026-12-26 13:01:38 UTC",
+  "n_active": 46,
+  "n_format_valid": 45,
   "n_online_resolves": 0,
   "n_failures": 0,
   "results": {
+    "alam_2020_esa_in2s3": {
+      "ref_id": "alam_2020_esa_in2s3",
+      "citation": "I. Alam, M. A. Ashraf, 'Effect of different device parameters on tin-based perovskite solar cell coupled with In2S3 electron transport layer and CuSCN and Spiro-OMeTAD alternative hole transport layers for high-efficiency performance,' Energy Sources A 46, 17080 (online 2020)",
+      "doi": "10.1080/15567036.2020.1820628",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "alipour_2024_scirep": {
+      "ref_id": "alipour_2024_scirep",
+      "citation": "A. Alipour, H. Alipour, 'Device modeling of high performance and eco-friendly FAMASnI3 based perovskite solar cell,' Sci. Rep. 14, 15427 (2024)",
+      "doi": "10.1038/s41598-024-66485-0",
+      "doi_format_valid": true,
+      "issues": []
+    },
     "araujo_2025_rsc_sust": {
       "ref_id": "araujo_2025_rsc_sust",
       "citation": "Ara\u00fajo V.H.D., Nogueira A.F., Trist\u00e3o J.C., dos Santos L.J., RSC Sustainability 3, 4314-4335 (2025)",
@@ -19,10 +33,10 @@
       "doi_format_valid": true,
       "issues": []
     },
-    "bi_2016_aem_spiro": {
-      "ref_id": "bi_2016_aem_spiro",
-      "citation": "D. Bi et al., 'Polymer-templated nucleation and crystal growth of perovskite films for solar cells with efficiency greater than 21%,' Adv. Energy Mater. 6, 1600457 (2016)",
-      "doi": "10.1002/aenm.201600457",
+    "bi_2016_natenergy": {
+      "ref_id": "bi_2016_natenergy",
+      "citation": "D. Bi et al., 'Polymer-templated nucleation and crystal growth of perovskite films for solar cells with efficiency greater than 21%,' Nat. Energy 1, 16142 (2016)",
+      "doi": "10.1038/nenergy.2016.142",
       "doi_format_valid": true,
       "issues": []
     },
@@ -42,8 +56,15 @@
     },
     "chabri_2023_jem": {
       "ref_id": "chabri_2023_jem",
-      "citation": "Chabri et al., J. Electron. Mater. 52, 2722 (2023)",
-      "doi": "10.1007/s11664-023-10247-5",
+      "citation": "Chabri, Benhouria, Oubelkacem, Kaiba, Essaoudi, Ainane, J. Electron. Mater. 52, 2722-2736 (2023). Numerical Analysis of Lead-free Cs2SnI6-Based Perovskite Solar Cell with Inorganic Charge Transport Layers Using SCAPS-1D.",
+      "doi": "10.1007/s11664-023-10235-x",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "chung_2012_jacs_cssni3": {
+      "ref_id": "chung_2012_jacs_cssni3",
+      "citation": "Chung, Song, Im, Androulakis, Malliakas, Li, Freeman, Kenney, Kanatzidis, J. Am. Chem. Soc. 134, 8579-8587 (2012). CsSnI3: Semiconductor or Metal? Hall measurements gave hole mobility ~585 cm^2/Vs, carrier density ~10^17 cm^-3.",
+      "doi": "10.1021/ja301539s",
       "doi_format_valid": true,
       "issues": []
     },
@@ -54,12 +75,35 @@
       "doi_format_valid": true,
       "issues": []
     },
+    "du_2016_cpb": {
+      "ref_id": "du_2016_cpb",
+      "citation": "H.-J. Du, W.-C. Wang, J.-Z. Zhu, 'Device simulation of lead-free CH3NH3SnI3 perovskite solar cells with high efficiency,' Chin. Phys. B 25, 108802 (2016)",
+      "doi": "10.1088/1674-1056/25/10/108802",
+      "doi_format_valid": true,
+      "issues": []
+    },
     "eperon_2014_ees": {
       "ref_id": "eperon_2014_ees",
       "citation": "Eperon et al., Energy Environ. Sci. 7, 982 (2014)",
       "doi": "10.1039/c3ee43822h",
       "doi_format_valid": true,
       "issues": []
+    },
+    "euvrard_2021_nrm": {
+      "ref_id": "euvrard_2021_nrm",
+      "citation": "Euvrard, Yan, Mitzi, 'Electrical doping in halide perovskites,' Nat. Rev. Mater. 6, 531 (2021). Reports MAPbI3 and MAPbBr3 typical doping <10^14 cm^-3 from multiple measurement methods.",
+      "doi": "10.1038/s41578-021-00286-z",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "gloeckler_2003_wcpec": {
+      "ref_id": "gloeckler_2003_wcpec",
+      "citation": "",
+      "doi": null,
+      "doi_format_valid": false,
+      "issues": [
+        "DOI missing or marked VERIFY"
+      ]
     },
     "green_2014_photonics": {
       "ref_id": "green_2014_photonics",
@@ -68,17 +112,17 @@
       "doi_format_valid": true,
       "issues": []
     },
-    "green_2014_photonics_absorption": {
-      "ref_id": "green_2014_photonics_absorption",
-      "citation": "M. A. Green, A. Ho-Baillie, H. J. Snaith, 'The emergence of perovskite solar cells,' Nat. Photon. 8, 506 (2014)",
-      "doi": "10.1038/nphoton.2014.134",
+    "hossain_2022_acs_omega": {
+      "ref_id": "hossain_2022_acs_omega",
+      "citation": "Hossain, Rubel, Toki, Alam, Rahman, Bencherif, ACS Omega 7, 43210-43230 (2022). Effect of Various Electron and Hole Transport Layers on the Performance of CsPbI3-Based Perovskite Solar Cells: A Numerical Investigation in DFT, SCAPS-1D, and wxAMPS Frameworks. Best device PCE 17.90% (ITO/TiO2/CsPbI3/CBTS/Au).",
+      "doi": "10.1021/acsomega.2c05912",
       "doi_format_valid": true,
       "issues": []
     },
-    "hossain_2022_acs_omega": {
-      "ref_id": "hossain_2022_acs_omega",
-      "citation": "Hossain et al., ACS Omega 7, 43210 (2022)",
-      "doi": "10.1021/acsomega.2c05912",
+    "hossain_2023_acsomega_cssni3": {
+      "ref_id": "hossain_2023_acsomega_cssni3",
+      "citation": "M. K. Hossain et al., 'Deep insights into the coupled optoelectronic and photovoltaic analysis of lead-free CsSnI3 perovskite-based solar cell using DFT calculations and SCAPS-1D simulations,' ACS Omega 8, 22466 (2023)",
+      "doi": "10.1021/acsomega.3c00306",
       "doi_format_valid": true,
       "issues": []
     },
@@ -96,6 +140,13 @@
       "doi_format_valid": true,
       "issues": []
     },
+    "kephart_2016_solmat": {
+      "ref_id": "kephart_2016_solmat",
+      "citation": "",
+      "doi": "10.1016/j.solmat.2016.05.050",
+      "doi_format_valid": true,
+      "issues": []
+    },
     "koh_2014_jpcc": {
       "ref_id": "koh_2014_jpcc",
       "citation": "T. M. Koh et al., 'Formamidinium-containing metal-halide: an alternative material for near-IR absorption perovskite solar cells,' J. Phys. Chem. C 118, 16458 (2014)",
@@ -110,10 +161,45 @@
       "doi_format_valid": true,
       "issues": []
     },
+    "magomedov_2018_aem_sam": {
+      "ref_id": "magomedov_2018_aem_sam",
+      "citation": "Magomedov, Al-Ashouri, Kasparavicius, Strazdaite, Niaura, Jost, Malinauskas, Albrecht, Getautis, Adv. Energy Mater. 8, 1801892 (2018). Self-assembled hole-transporting monolayer; PCE 17.8%. SAM thickness ~1 nm \u2014 bulk transport parameters are not well-defined.",
+      "doi": "10.1002/aenm.201801892",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "milot_2016_jpcl": {
+      "ref_id": "milot_2016_jpcl",
+      "citation": "R. L. Milot et al., 'Radiative monomolecular recombination boosts amplified spontaneous emission in HC(NH2)2SnI3 perovskite films,' J. Phys. Chem. Lett. 7, 4178 (2016)",
+      "doi": "10.1021/acs.jpclett.6b02030",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "min_2021_nature": {
+      "ref_id": "min_2021_nature",
+      "citation": "Min, Lee, Kim, Park, Hu, Lee, Kim, Choi, Kim, Cho, Kim, Choi, Hong, Park, Heo, Hwang, Choi, Bae, Kim, Hong, Seo, Park, Kim, Yang, Seok, Nature 598, 444-450 (2021). Perovskite solar cells with atomically coherent interlayers on SnO2 electrodes. NREL-certified PCE 25.7%.",
+      "doi": "10.1038/s41586-021-03964-8",
+      "doi_format_valid": true,
+      "issues": []
+    },
     "minemoto_2015_solmat": {
       "ref_id": "minemoto_2015_solmat",
       "citation": "Minemoto & Murata, Sol. Energy Mater. Sol. Cells 133, 8 (2015)",
       "doi": "10.1016/j.solmat.2014.10.036",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "noman_2023_rscadv": {
+      "ref_id": "noman_2023_rscadv",
+      "citation": "M. Noman et al., '26.48% efficient and stable FAPbI3 perovskite solar cells employing SrCu2O2 as hole transport layer,' RSC Adv. 13, 1892 (2023)",
+      "doi": "10.1039/d2ra06535e",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "patel_2021_scirep": {
+      "ref_id": "patel_2021_scirep",
+      "citation": "P. K. Patel, 'Device simulation of highly efficient eco-friendly CH3NH3SnI3 perovskite solar cell,' Sci. Rep. 11, 3082 (2021)",
+      "doi": "10.1038/s41598-021-82817-w",
       "doi_format_valid": true,
       "issues": []
     },
@@ -131,6 +217,13 @@
       "doi_format_valid": true,
       "issues": []
     },
+    "saidaminov_2015_natcomm_mapbbr3": {
+      "ref_id": "saidaminov_2015_natcomm_mapbbr3",
+      "citation": "Saidaminov et al., Nat. Commun. 6, 7586 (2015). High-quality bulk hybrid perovskite single crystals within minutes by inverse temperature crystallization. Reports MAPbBr3 single-crystal trap density 5.8e9 cm^-3 by SCLC.",
+      "doi": "10.1038/ncomms8586",
+      "doi_format_valid": true,
+      "issues": []
+    },
     "saliba_2016_ees": {
       "ref_id": "saliba_2016_ees",
       "citation": "Saliba M., Matsui T., Seo J.Y. et al., \"Cesium-containing triple cation perovskite solar cells: improved stability, reproducibility and high efficiency\", Energy Environ. Sci. 9, 1989-1997 (2016)",
@@ -138,10 +231,10 @@
       "doi_format_valid": true,
       "issues": []
     },
-    "savva_2019_aem_PEDOT": {
-      "ref_id": "savva_2019_aem_PEDOT",
-      "citation": "A. Savva et al., 'PEDOT:PSS in perovskite solar cells,' Solar RRL 3, 1900033 (2019)",
-      "doi": "10.1002/solr.201900033",
+    "schulz_2014_ees": {
+      "ref_id": "schulz_2014_ees",
+      "citation": "P. Schulz, E. Edri, S. Kirmayer, G. Hodes, D. Cahen, A. Kahn, 'Interface energetics in organo-metal halide perovskite-based photovoltaic cells,' Energy Environ. Sci. 7, 1377 (2014)",
+      "doi": "10.1039/c4ee00168k",
       "doi_format_valid": true,
       "issues": []
     },
@@ -152,10 +245,31 @@
       "doi_format_valid": true,
       "issues": []
     },
+    "shin_2016_chemmater_cbts": {
+      "ref_id": "shin_2016_chemmater_cbts",
+      "citation": "Shin, Saparov, Zhu, Huhn, Blum, Mitzi, Chem. Mater. 28, 4771-4780 (2016). BaCu2Sn(S,Se)4: Earth-Abundant Chalcogenides for Thin-Film Photovoltaics.",
+      "doi": "10.1021/acs.chemmater.6b01832",
+      "doi_format_valid": true,
+      "issues": []
+    },
     "snaith_2013_jpcl": {
       "ref_id": "snaith_2013_jpcl",
       "citation": "H. J. Snaith et al., 'Anomalous hysteresis in perovskite solar cells,' J. Phys. Chem. Lett. 5, 1511 (2014)",
       "doi": "10.1021/jz500113x",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "song_2016_vacuum": {
+      "ref_id": "song_2016_vacuum",
+      "citation": "",
+      "doi": "10.1016/j.vacuum.2015.03.008",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "srivastava_2024_heliyon": {
+      "ref_id": "srivastava_2024_heliyon",
+      "citation": "A. Srivastava, A. K. Sharma, P. K. Jha, M. Kumar, N. K. Chourasia, R. K. Chourasia, 'Parametric optimization for the performance analysis of novel hybrid organo-perovskite solar cell via SCAPS-1D simulation,' Heliyon 10, e38169 (2024)",
+      "doi": "10.1016/j.heliyon.2024.e38169",
       "doi_format_valid": true,
       "issues": []
     },
@@ -173,17 +287,17 @@
       "doi_format_valid": true,
       "issues": []
     },
-    "wang_2019_acsel_sn": {
-      "ref_id": "wang_2019_acsel_sn",
-      "citation": "F. Wang et al., 'Stable lead-free tin halide perovskite solar cells,' ACS Energy Lett. 4, 222 (2019)",
-      "doi": "10.1021/acsenergylett.8b02281",
+    "wang_2019_acsel_srv": {
+      "ref_id": "wang_2019_acsel_srv",
+      "citation": "Wang, Bonoldi, Gibson, Lyu, Ho, Hueston, Marquez, Ginger, ACS Energy Lett. 4, 222-227 (2019). Reducing surface recombination velocities at the electrical contacts will improve perovskite photovoltaics. Time-resolved PL measurements of SRV on 14 transport materials.",
+      "doi": "10.1021/acsenergylett.8b02058",
       "doi_format_valid": true,
       "issues": []
     },
-    "yang_2015_nat_materials": {
-      "ref_id": "yang_2015_nat_materials",
-      "citation": "W. S. Yang et al., 'High-performance photovoltaic perovskite layers fabricated through intramolecular exchange,' Science 348, 1234 (2015)",
-      "doi": "10.1126/science.aaa9272",
+    "xu_2022_mrx": {
+      "ref_id": "xu_2022_mrx",
+      "citation": "X. Xu, J. Wang, D. Cao, Y. Zhou, Z. Jiao, 'Design of all-inorganic hole-transport-material-free CsPbI3/CsSnI3 heterojunction solar cells by device simulation,' Mater. Res. Express 9, 025509 (2022)",
+      "doi": "10.1088/2053-1591/ac5778",
       "doi_format_valid": true,
       "issues": []
     },
@@ -201,12 +315,31 @@
       "doi_format_valid": true,
       "issues": []
     },
-    "zhao_2017_aem": {
-      "ref_id": "zhao_2017_aem",
-      "citation": "Zhao et al., Adv. Energy Mater. 7, 1700131 (2017)",
-      "doi": "10.1002/aenm.201700131",
+    "zhou_2016_solener": {
+      "ref_id": "zhou_2016_solener",
+      "citation": "Y. Zhou et al., 'Two-dimensional device modeling of CH3NH3PbI3 based planar heterojunction perovskite solar cells,' Sol. Energy 123, 51 (2016)",
+      "doi": "10.1016/j.solener.2015.11.009",
+      "doi_format_valid": true,
+      "issues": []
+    },
+    "zyoud_2021_crystals": {
+      "ref_id": "zyoud_2021_crystals",
+      "citation": "",
+      "doi": "10.3390/cryst11121454",
       "doi_format_valid": true,
       "issues": []
     }
-  }
+  },
+  "unsourced": [
+    "| TiO2 | Nc_cm3 | 2.2e+18 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 2.0e18 cm-3. In a test this difference had little effect on the results. |",
+    "| TiO2 | doping_cm3 | 1e+17 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 9e16 cm-3. In a test this difference had little effect on the results. |",
+    "| ZnO | Nc_cm3 | 2.2e+18 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 3.7e18 cm-3. In a test this difference had little effect on the results. |",
+    "| C60 | mu_p_cm2_Vs | 0.035 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 0.0035 cm2/Vs. In a test this difference had little effect on the results. |",
+    "| C60 | doping_cm3 | 2.6e+17 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 1e17 cm-3. In a test this difference had little effect on the results. |",
+    "| NiO | eps_r | 11.75 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 10.7. In a test this difference had little effect on the results. |",
+    "| NiO | mu_n_cm2_Vs | 0.012 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 12 cm2/Vs. In a test this difference had little effect on the results. |",
+    "| NiO | mu_p_cm2_Vs | 0.028 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 2.8 cm2/Vs. In a test this difference had little effect on the results. |",
+    "| CuSCN | mu_n_cm2_Vs | 0.0001 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 100 cm2/Vs. In a test this difference had little effect on the results. |",
+    "| PEDOT:PSS | mu_n_cm2_Vs | 0.001 | No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 0.045 cm2/Vs. In a test this difference had little effect on the results. |"
+  ]
 }

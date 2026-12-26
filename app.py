@@ -1304,8 +1304,8 @@ with tabs[8]:
                 st.markdown(f"**Estimates**: {disc.get('what_is_an_estimate', '')}")
                 st.markdown(f"**To regenerate**: {disc.get('how_to_regenerate', '')}")
 
-        sub1, sub2 = st.tabs(["🔬 SCAPS-reference (verified DOIs only)",
-                                "📊 Experimental (verified DOIs only)"])
+        sub1, sub2 = st.tabs(["🔬 SCAPS-reference (DOI-cited)",
+                                "📊 Experimental (DOI-cited)"])
 
         # ============================================================
         with sub1:
@@ -1314,7 +1314,7 @@ with tabs[8]:
 
             st.markdown(
                 "Drift-diffusion benchmark against published SCAPS-1D references. "
-                "**Every reference has a verified DOI** that resolves via doi.org. "
+                "Every reference has a DOI. "
                 "Click 🔗 in any row to open the original paper."
             )
 
@@ -1487,8 +1487,8 @@ with tabs[8]:
             summary = exp["summary"]
 
             st.markdown(
-                "Benchmark against fabricated, measured cells. **Every reference "
-                "has a verified DOI**. Expected errors 15-30% because a 1D DD "
+                "Benchmark against fabricated, measured cells. Every reference "
+                "has a DOI. Expected errors 15-30% because a 1D DD "
                 "solver cannot capture 2D/3D effects, grain boundaries, or area "
                 "scaling."
             )
@@ -1698,8 +1698,8 @@ with tabs[9]:
 
     st.caption(
         "💡 Click 🔗 **Open** in any row to open that source paper at doi.org. "
-        "Every value carries its own DOI — no shared citations across "
-        "unrelated parameters."
+        "Values marked LOW have no confirmed source, are derived or are "
+        "poorly constrained, and the notes give the reason."
     )
 
     # Show full reference list with clickable links
@@ -1742,8 +1742,8 @@ with tabs[9]:
             },
         )
         st.caption(
-            f"Total {len(ref_rows)} active references, all with verified DOIs and "
-            "clickable URLs. Tombstone entries (deprecated/removed references) "
+            f"Total {len(ref_rows)} entries, {sum(1 for r in ref_rows if r['Verified'])} with a "
+            "checked DOI or source. Tombstone entries (deprecated/removed references) "
             "are kept in the JSON for audit trail but hidden here."
         )
 
@@ -1884,7 +1884,7 @@ with tabs[10]:
 
     st.markdown("---")
     st.caption(
-        "All material parameters are loaded from the database with verified DOIs. "
+        "All material parameters are loaded from the database, which names the source of each value. "
         "Spectral filtering uses the corrected Tauc absorption form. No fudge factors."
     )
 

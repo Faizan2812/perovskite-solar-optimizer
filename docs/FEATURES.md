@@ -188,11 +188,11 @@ It doesn't tell you whether those parameters are fabricable.
 
 ### Experimental subtab
 
-- **5 fabricated cells** from Saliba 2016, Jeon 2018, Liu 2013, Wang 2019,
+- **4 fabricated cells** from Saliba 2016, Jeon 2018, Liu 2013,
   Kim 2019 (2 NREL-certified)
-- **Mean PCE error**: 19.3% — expected because 1D DD can't capture 2D/3D
-  effects
-- **All 5 within 30%** of measured values
+- **Mean PCE error**: 11.5%, largest 18.1%, because a 1D solver cannot
+  capture 2D/3D effects
+- A fifth cell (MASnI3) has no confirmed source. It is listed but not averaged
 
 **What you see**:
 - Summary metrics

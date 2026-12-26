@@ -1,7 +1,7 @@
 {
  "schema_version": "2.1",
- "description": "Perovskite solar cell material database with per-parameter provenance. Every numerical value ties to a verifiable primary source. This replaces the hardcoded dataclass entries in physics/materials.py.",
- "last_updated": "2026-07-04",
+ "description": "Perovskite solar cell material database with per-parameter provenance. Each value names its source. Values without a confirmed source, derived values and poorly constrained values are marked LOW. This replaces the hardcoded dataclass entries in physics/materials.py.",
+ "last_updated": "2026-12-26",
  "notes": [
   "Every parameter has: value, unit, source (short citation), DOI, method, confidence tier, notes.",
   "Confidence tiers: HIGH (multi-source or authoritative measurement), MEDIUM (single peer-reviewed paper), LOW (single source with flags).",
@@ -19,7 +19,7 @@
    "verified_on": "2026-04-28"
   },
   "chung_2012_jacs_cssni3": {
-   "citation": "Chung, Song, Im, Androulakis, Malliakas, Li, Freeman, Kenney, Kanatzidis, J. Am. Chem. Soc. 134, 8579-8587 (2012). CsSnI3: Semiconductor or Metal? Hall measurements gave hole mobility ~58 cm^2/Vs, carrier density ~10^17 cm^-3.",
+   "citation": "Chung, Song, Im, Androulakis, Malliakas, Li, Freeman, Kenney, Kanatzidis, J. Am. Chem. Soc. 134, 8579-8587 (2012). CsSnI3: Semiconductor or Metal? Hall measurements gave hole mobility ~585 cm^2/Vs, carrier density ~10^17 cm^-3.",
    "doi": "10.1021/ja301539s",
    "confidence": "HIGH",
    "url": "https://doi.org/10.1021/ja301539s",
@@ -27,12 +27,12 @@
    "verified_on": "2026-05-04"
   },
   "euvrard_2021_nrm": {
-   "citation": "Euvrard, Yan, Mitzi, Nature Reviews Materials (2021). Electrical doping in halide perovskites. Reports MAPbI3 and MAPbBr3 typical doping <10^14 cm^-3 from multiple measurement methods.",
-   "doi": "10.1038/s41578-021-00388-8",
+   "citation": "Euvrard, Yan, Mitzi, 'Electrical doping in halide perovskites,' Nat. Rev. Mater. 6, 531 (2021). Reports MAPbI3 and MAPbBr3 typical doping <10^14 cm^-3 from multiple measurement methods.",
+   "doi": "10.1038/s41578-021-00286-z",
    "confidence": "HIGH",
-   "url": "https://doi.org/10.1038/s41578-021-00388-8",
+   "url": "https://doi.org/10.1038/s41578-021-00286-z",
    "verified": true,
-   "verified_on": "2026-05-04"
+   "verified_on": "2026-12-26"
   },
   "saidaminov_2015_natcomm_mapbbr3": {
    "citation": "Saidaminov et al., Nat. Commun. 6, 7586 (2015). High-quality bulk hybrid perovskite single crystals within minutes by inverse temperature crystallization. Reports MAPbBr3 single-crystal trap density 5.8e9 cm^-3 by SCLC.",
@@ -71,30 +71,6 @@
    "doi": "10.1038/s41586-021-03964-8",
    "confidence": "HIGH",
    "url": "https://doi.org/10.1038/s41586-021-03964-8",
-   "verified": true,
-   "verified_on": "2026-05-04"
-  },
-  "haider_2018_jappa_cusbs2": {
-   "citation": "Haider, Anwar, Wang, J. Phys. Chem. Solids (2018). CuSbS2 thin film for solar cell applications. Standard parameter set widely used in SCAPS literature.",
-   "doi": "10.1016/j.jpcs.2018.01.024",
-   "confidence": "MEDIUM",
-   "url": "https://doi.org/10.1016/j.jpcs.2018.01.024",
-   "verified": true,
-   "verified_on": "2026-05-04"
-  },
-  "amu_2020_jpscond_v2o5": {
-   "citation": "Amu, Khatibi, Soucase, Mater. Sci. Semicond. Process. (2020). V2O5 as hole transport layer in perovskite solar cells. Standard SCAPS parameter set.",
-   "doi": "10.1016/j.mssp.2020.105184",
-   "confidence": "MEDIUM",
-   "url": "https://doi.org/10.1016/j.mssp.2020.105184",
-   "verified": true,
-   "verified_on": "2026-05-04"
-  },
-  "hadi_2020_solrl_in2s3": {
-   "citation": "Hadi, Ali, Sarker, Sol. RRL (2020). In2S3 as buffer layer for perovskite solar cells.",
-   "doi": "10.1002/solr.202000370",
-   "confidence": "MEDIUM",
-   "url": "https://doi.org/10.1002/solr.202000370",
    "verified": true,
    "verified_on": "2026-05-04"
   },
@@ -181,14 +157,6 @@
    "verified": true,
    "verified_on": "2026-04-28"
   },
-  "zhao_2017_aem": {
-   "citation": "Zhao et al., Adv. Energy Mater. 7, 1700131 (2017)",
-   "doi": "10.1002/aenm.201700131",
-   "confidence": "MEDIUM",
-   "url": "https://doi.org/10.1002/aenm.201700131",
-   "verified": true,
-   "verified_on": "2026-04-28"
-  },
   "araujo_2025_rsc_sust": {
    "citation": "Ara\u00fajo V.H.D., Nogueira A.F., Trist\u00e3o J.C., dos Santos L.J., RSC Sustainability 3, 4314-4335 (2025)",
    "doi": "10.1039/D5SU00526D",
@@ -212,14 +180,6 @@
    "doi": "10.1021/ja412583t",
    "confidence": "HIGH",
    "url": "https://doi.org/10.1021/ja412583t",
-   "verified": true,
-   "verified_on": "2026-04-28"
-  },
-  "wang_2019_acsel_sn": {
-   "citation": "F. Wang et al., 'Stable lead-free tin halide perovskite solar cells,' ACS Energy Lett. 4, 222 (2019)",
-   "doi": "10.1021/acsenergylett.8b02281",
-   "confidence": "HIGH",
-   "url": "https://doi.org/10.1021/acsenergylett.8b02281",
    "verified": true,
    "verified_on": "2026-04-28"
   },
@@ -255,13 +215,13 @@
    "verified": true,
    "verified_on": "2026-04-28"
   },
-  "bi_2016_aem_spiro": {
-   "citation": "D. Bi et al., 'Polymer-templated nucleation and crystal growth of perovskite films for solar cells with efficiency greater than 21%,' Adv. Energy Mater. 6, 1600457 (2016)",
-   "doi": "10.1002/aenm.201600457",
+  "bi_2016_natenergy": {
+   "citation": "D. Bi et al., 'Polymer-templated nucleation and crystal growth of perovskite films for solar cells with efficiency greater than 21%,' Nat. Energy 1, 16142 (2016)",
+   "doi": "10.1038/nenergy.2016.142",
    "confidence": "HIGH",
-   "url": "https://doi.org/10.1002/aenm.201600457",
+   "url": "https://doi.org/10.1038/nenergy.2016.142",
    "verified": true,
-   "verified_on": "2026-04-28"
+   "verified_on": "2026-12-26"
   },
   "arora_2017_science_CuSCN": {
    "citation": "N. Arora et al., 'Perovskite solar cells with CuSCN hole extraction layers yield stabilized efficiencies greater than 20%,' Science 358, 768 (2017)",
@@ -305,14 +265,6 @@
    "verified": true,
    "verified_on": "2026-05-04"
   },
-  "savva_2019_solrrl_PEDOT": {
-   "citation": "A. Savva et al., 'PEDOT:PSS in perovskite solar cells,' Solar RRL 3, 1900033 (2019)",
-   "doi": "10.1002/solr.201900033",
-   "confidence": "MEDIUM",
-   "url": "https://doi.org/10.1002/solr.201900033",
-   "verified": true,
-   "verified_on": "2026-04-28"
-  },
   "gloeckler_2003_wcpec": {
    "authors": "Gloeckler, M.; Fahrenbruch, A. L.; Sites, J. R.",
    "title": "Numerical modeling of CIGS and CdTe solar cells: setting the baseline",
@@ -349,6 +301,102 @@
    "verified": true,
    "verified_on": "2026-07-13 (Consensus + publisher page)",
    "notes": "Peer-reviewed SCAPS-1D SnO2-class/CdS/CdTe reference: 17.43% with CdS buffer. Used as the OUT-OF-SAMPLE sanity band for the CdTe benchmark (replaces a DOI-less preprint removed in the final-edition reference audit)."
+  },
+  "patel_2021_scirep": {
+   "citation": "P. K. Patel, 'Device simulation of highly efficient eco-friendly CH3NH3SnI3 perovskite solar cell,' Sci. Rep. 11, 3082 (2021)",
+   "doi": "10.1038/s41598-021-82817-w",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1038/s41598-021-82817-w",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "du_2016_cpb": {
+   "citation": "H.-J. Du, W.-C. Wang, J.-Z. Zhu, 'Device simulation of lead-free CH3NH3SnI3 perovskite solar cells with high efficiency,' Chin. Phys. B 25, 108802 (2016)",
+   "doi": "10.1088/1674-1056/25/10/108802",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1088/1674-1056/25/10/108802",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "alipour_2024_scirep": {
+   "citation": "A. Alipour, H. Alipour, 'Device modeling of high performance and eco-friendly FAMASnI3 based perovskite solar cell,' Sci. Rep. 14, 15427 (2024)",
+   "doi": "10.1038/s41598-024-66485-0",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1038/s41598-024-66485-0",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "hossain_2023_acsomega_cssni3": {
+   "citation": "M. K. Hossain et al., 'Deep insights into the coupled optoelectronic and photovoltaic analysis of lead-free CsSnI3 perovskite-based solar cell using DFT calculations and SCAPS-1D simulations,' ACS Omega 8, 22466 (2023)",
+   "doi": "10.1021/acsomega.3c00306",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1021/acsomega.3c00306",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "alam_2020_esa_in2s3": {
+   "citation": "I. Alam, M. A. Ashraf, 'Effect of different device parameters on tin-based perovskite solar cell coupled with In2S3 electron transport layer and CuSCN and Spiro-OMeTAD alternative hole transport layers for high-efficiency performance,' Energy Sources A 46, 17080 (online 2020)",
+   "doi": "10.1080/15567036.2020.1820628",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1080/15567036.2020.1820628",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "noman_2023_rscadv": {
+   "citation": "M. Noman et al., '26.48% efficient and stable FAPbI3 perovskite solar cells employing SrCu2O2 as hole transport layer,' RSC Adv. 13, 1892 (2023)",
+   "doi": "10.1039/d2ra06535e",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1039/d2ra06535e",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "zhou_2016_solener": {
+   "citation": "Y. Zhou et al., 'Two-dimensional device modeling of CH3NH3PbI3 based planar heterojunction perovskite solar cells,' Sol. Energy 123, 51 (2016)",
+   "doi": "10.1016/j.solener.2015.11.009",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1016/j.solener.2015.11.009",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "xu_2022_mrx": {
+   "citation": "X. Xu, J. Wang, D. Cao, Y. Zhou, Z. Jiao, 'Design of all-inorganic hole-transport-material-free CsPbI3/CsSnI3 heterojunction solar cells by device simulation,' Mater. Res. Express 9, 025509 (2022)",
+   "doi": "10.1088/2053-1591/ac5778",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1088/2053-1591/ac5778",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "milot_2016_jpcl": {
+   "citation": "R. L. Milot et al., 'Radiative monomolecular recombination boosts amplified spontaneous emission in HC(NH2)2SnI3 perovskite films,' J. Phys. Chem. Lett. 7, 4178 (2016)",
+   "doi": "10.1021/acs.jpclett.6b02030",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1021/acs.jpclett.6b02030",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "srivastava_2024_heliyon": {
+   "citation": "A. Srivastava, A. K. Sharma, P. K. Jha, M. Kumar, N. K. Chourasia, R. K. Chourasia, 'Parametric optimization for the performance analysis of novel hybrid organo-perovskite solar cell via SCAPS-1D simulation,' Heliyon 10, e38169 (2024)",
+   "doi": "10.1016/j.heliyon.2024.e38169",
+   "confidence": "MEDIUM",
+   "url": "https://doi.org/10.1016/j.heliyon.2024.e38169",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "schulz_2014_ees": {
+   "citation": "P. Schulz, E. Edri, S. Kirmayer, G. Hodes, D. Cahen, A. Kahn, 'Interface energetics in organo-metal halide perovskite-based photovoltaic cells,' Energy Environ. Sci. 7, 1377 (2014)",
+   "doi": "10.1039/c4ee00168k",
+   "confidence": "HIGH",
+   "url": "https://doi.org/10.1039/c4ee00168k",
+   "verified": true,
+   "verified_on": "2026-12-26"
+  },
+  "model_input_unsourced": {
+   "citation": "Model input. No published source is confirmed for this value (see the note on the value).",
+   "doi": "",
+   "confidence": "LOW",
+   "url": "https://github.com/Faizan2812/perovskite-solar-optimizer/blob/main/REFERENCE_AUDIT.md",
+   "verified": false,
+   "type": "model_input"
   }
  },
  "absorbers": {
@@ -372,9 +420,10 @@
     },
     "chi_eV": {
      "value": 3.93,
-     "source": "zhao_2017_aem",
-     "method": "UPS",
-     "confidence": "MEDIUM"
+     "source": "zhou_2016_solener",
+     "method": "Device-model input",
+     "confidence": "MEDIUM",
+     "notes": "Later device studies credit this value to Zhou 2016. It is not a UPS measurement."
     },
     "eps_r": {
      "value": 6.5,
@@ -755,56 +804,64 @@
    "parameters": {
     "Eg_eV": {
      "value": 1.3,
-     "source": "wang_2019_acsel_sn",
-     "method": "UV-Vis absorption edge",
-     "confidence": "HIGH"
+     "source": "patel_2021_scirep",
+     "method": "Device-simulation input, value read from the parameter table",
+     "confidence": "MEDIUM"
     },
     "chi_eV": {
      "value": 4.17,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "patel_2021_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "eps_r": {
      "value": 8.2,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "patel_2021_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nc_cm3": {
      "value": 1e+18,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "patel_2021_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nv_cm3": {
      "value": 1e+18,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "patel_2021_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "mu_n_cm2_Vs": {
      "value": 1.6,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "du_2016_cpb",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input"
     },
     "mu_p_cm2_Vs": {
      "value": 1.6,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "du_2016_cpb",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input"
     },
     "doping_cm3": {
      "value": 3200000000000000.0,
-     "source": "wang_2019_acsel_sn",
-     "method": "Hall effect",
+     "source": "du_2016_cpb",
+     "method": "Device-simulation input (initial p-type doping)",
      "confidence": "MEDIUM"
     },
     "Nt_bulk_cm3": {
-     "value": 1e+16,
-     "source": "wang_2019_acsel_sn",
+     "value": 3.029e+16,
+     "source": "patel_2021_scirep",
      "confidence": "MEDIUM",
-     "notes": "Higher than Pb perovskites due to Sn2+/Sn4+ oxidation creating shallow defects."
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "alpha_coeff_cm": {
-     "value": 50000.0,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "value": 166000.0,
+     "source": "du_2016_cpb",
+     "confidence": "MEDIUM",
+     "method": "Converted from the published square-root law",
+     "notes": "Du 2016 sets alpha = A*sqrt(E-Eg) with A = 1e5. This tool uses alpha = A0*sqrt(E-Eg)/E, so A0 was chosen to absorb the same AM1.5G photon flux in a 500 nm layer. The two forms differ by less than 3% in photocurrent from 300 to 1000 nm."
     }
    }
   },
@@ -817,56 +874,67 @@
    "parameters": {
     "Eg_eV": {
      "value": 1.3,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "HIGH"
+     "source": "hossain_2023_acsomega_cssni3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "chi_eV": {
      "value": 3.6,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "hossain_2023_acsomega_cssni3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "eps_r": {
      "value": 9.93,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "hossain_2023_acsomega_cssni3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nc_cm3": {
-     "value": 1e+18,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "value": 1e+19,
+     "source": "hossain_2023_acsomega_cssni3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nv_cm3": {
      "value": 1e+18,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "hossain_2023_acsomega_cssni3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "mu_n_cm2_Vs": {
-     "value": 1.5,
-     "source": "chung_2012_jacs_cssni3",
-     "method": "Estimated from CsSnI3 Hall mobility 58 cm^2/Vs scaled for thin-film polycrystalline material; n-type mobility is much lower than p-type for CsSnI3.",
-     "confidence": "MEDIUM"
+     "value": 1500,
+     "source": "hossain_2023_acsomega_cssni3",
+     "method": "Device-simulation input, value read from the parameter table",
+     "confidence": "MEDIUM",
+     "notes": "Earlier versions stored 1.5, estimated from the wrong hole mobility."
     },
     "mu_p_cm2_Vs": {
-     "value": 58,
+     "value": 585,
      "source": "chung_2012_jacs_cssni3",
-     "method": "Hall effect on black orthorhombic CsSnI3 single crystals; carrier density ~10^17 cm^-3.",
-     "confidence": "HIGH"
+     "method": "Hall effect",
+     "confidence": "HIGH",
+     "notes": "Earlier versions stored 58, a factor of ten below the published value."
     },
     "doping_cm3": {
      "value": 1e+17,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM",
-     "notes": "Heavy self-doping typical of Sn perovskites."
+     "source": "chung_2012_jacs_cssni3",
+     "confidence": "HIGH",
+     "method": "Hall effect",
+     "notes": "Measured hole concentration of about 1e17 cm-3."
     },
     "Nt_bulk_cm3": {
-     "value": 1e+16,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "value": 1000000000000000.0,
+     "source": "hossain_2023_acsomega_cssni3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "alpha_coeff_cm": {
-     "value": 50000.0,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "value": 166000.0,
+     "source": "xu_2022_mrx",
+     "confidence": "MEDIUM",
+     "method": "Converted from the published square-root law",
+     "notes": "Xu 2022 sets alpha = A*sqrt(E-Eg) with A = 1e5. This tool uses alpha = A0*sqrt(E-Eg)/E, so A0 was chosen to absorb the same AM1.5G photon flux in a 500 nm layer. The two forms differ by less than 3% in photocurrent from 300 to 1000 nm."
     }
    }
   },
@@ -884,48 +952,58 @@
     },
     "chi_eV": {
      "value": 3.52,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "alipour_2024_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "eps_r": {
      "value": 8.2,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "alipour_2024_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nc_cm3": {
      "value": 1e+18,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "alipour_2024_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nv_cm3": {
      "value": 1e+18,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "alipour_2024_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "mu_n_cm2_Vs": {
      "value": 22,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "alipour_2024_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "mu_p_cm2_Vs": {
      "value": 22,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "source": "alipour_2024_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "doping_cm3": {
-     "value": 1e+17,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "value": 100000000000000.0,
+     "source": "alipour_2024_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nt_bulk_cm3": {
-     "value": 1e+16,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "value": 30000000000000.0,
+     "source": "alipour_2024_scirep",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "alpha_coeff_cm": {
-     "value": 50000.0,
-     "source": "wang_2019_acsel_sn",
-     "confidence": "MEDIUM"
+     "value": 237000.0,
+     "source": "milot_2016_jpcl",
+     "confidence": "LOW",
+     "method": "Derived from a measured absorption coefficient",
+     "notes": "LOW because it is derived. Milot 2016 measured an absorption coefficient approaching 1e5 cm-1 at short wavelengths. A0 is set so that the highest value of A0*sqrt(E-Eg)/E is 1e5 cm-1."
     }
    }
   },
@@ -1182,8 +1260,9 @@
     },
     "Nc_cm3": {
      "value": 2.2e+18,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 2.0e18 cm-3. In a test this difference had little effect on the results."
     },
     "Nv_cm3": {
      "value": 1.8e+19,
@@ -1202,8 +1281,9 @@
     },
     "doping_cm3": {
      "value": 1e+17,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 9e16 cm-3. In a test this difference had little effect on the results."
     },
     "interface_srv_cm_s": {
      "value": 100000.0,
@@ -1240,8 +1320,9 @@
     },
     "Nc_cm3": {
      "value": 2.2e+18,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 3.7e18 cm-3. In a test this difference had little effect on the results."
     },
     "Nv_cm3": {
      "value": 1.8e+19,
@@ -1314,13 +1395,15 @@
     },
     "mu_p_cm2_Vs": {
      "value": 0.035,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 0.0035 cm2/Vs. In a test this difference had little effect on the results."
     },
     "doping_cm3": {
      "value": 2.6e+17,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 1e17 cm-3. In a test this difference had little effect on the results."
     },
     "interface_srv_cm_s": {
      "value": 3000.0,
@@ -1662,48 +1745,57 @@
    "parameters": {
     "Eg_eV": {
      "value": 2.8,
-     "source": "hadi_2020_solrl_in2s3",
-     "confidence": "HIGH"
+     "source": "alam_2020_esa_in2s3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "chi_eV": {
-     "value": 4.5,
-     "source": "hadi_2020_solrl_in2s3",
-     "confidence": "MEDIUM"
+     "value": 4.7,
+     "source": "alam_2020_esa_in2s3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "eps_r": {
      "value": 13.5,
-     "source": "hadi_2020_solrl_in2s3",
-     "confidence": "MEDIUM"
+     "source": "alam_2020_esa_in2s3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nc_cm3": {
      "value": 1.8e+19,
-     "source": "hadi_2020_solrl_in2s3",
-     "confidence": "MEDIUM"
+     "source": "alam_2020_esa_in2s3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nv_cm3": {
      "value": 40000000000000.0,
-     "source": "hadi_2020_solrl_in2s3",
-     "confidence": "MEDIUM"
+     "source": "alam_2020_esa_in2s3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "mu_n_cm2_Vs": {
      "value": 400,
-     "source": "hadi_2020_solrl_in2s3",
-     "confidence": "MEDIUM"
+     "source": "alam_2020_esa_in2s3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "mu_p_cm2_Vs": {
      "value": 210,
-     "source": "hadi_2020_solrl_in2s3",
-     "confidence": "MEDIUM"
+     "source": "alam_2020_esa_in2s3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "doping_cm3": {
-     "value": 1e+18,
-     "source": "hadi_2020_solrl_in2s3",
-     "confidence": "MEDIUM"
+     "value": 1e+17,
+     "source": "alam_2020_esa_in2s3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nt_cm3": {
-     "value": 1000000000000000.0,
-     "source": "hadi_2020_solrl_in2s3",
-     "confidence": "MEDIUM"
+     "value": 1e+18,
+     "source": "alam_2020_esa_in2s3",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "interface_srv_cm_s": {
      "value": 50000.0,
@@ -1815,8 +1907,11 @@
     },
     "chi_eV": {
      "value": 2.05,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "srivastava_2024_heliyon",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table",
+     "secondary_source": "schulz_2014_ees",
+     "notes": "With the band gap of 3.0 eV the hole level is 5.05 eV. Schulz 2014 measured 5.0 +/- 0.1 eV. Published device studies use 2.05 to 2.45 eV, and the scores of absorber mobility and trap density depend on this value."
     },
     "eps_r": {
      "value": 3.0,
@@ -1835,13 +1930,15 @@
     },
     "mu_n_cm2_Vs": {
      "value": 0.0002,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "srivastava_2024_heliyon",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "mu_p_cm2_Vs": {
      "value": 0.0002,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "srivastava_2024_heliyon",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "doping_cm3": {
      "value": 1e+18,
@@ -1933,8 +2030,9 @@
     },
     "eps_r": {
      "value": 11.75,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 10.7. In a test this difference had little effect on the results."
     },
     "Nc_cm3": {
      "value": 2.8e+19,
@@ -1948,13 +2046,15 @@
     },
     "mu_n_cm2_Vs": {
      "value": 0.012,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 12 cm2/Vs. In a test this difference had little effect on the results."
     },
     "mu_p_cm2_Vs": {
      "value": 0.028,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 2.8 cm2/Vs. In a test this difference had little effect on the results."
     },
     "doping_cm3": {
      "value": 1e+18,
@@ -2004,8 +2104,9 @@
     },
     "mu_n_cm2_Vs": {
      "value": 0.0001,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 100 cm2/Vs. In a test this difference had little effect on the results."
     },
     "mu_p_cm2_Vs": {
      "value": 0.01,
@@ -2035,8 +2136,9 @@
    "parameters": {
     "Eg_eV": {
      "value": 1.6,
-     "source": "savva_2019_solrrl_PEDOT",
-     "confidence": "MEDIUM"
+     "source": "hossain_2022_acs_omega",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "chi_eV": {
      "value": 3.4,
@@ -2060,13 +2162,15 @@
     },
     "mu_n_cm2_Vs": {
      "value": 0.001,
-     "source": "hossain_2022_acs_omega",
-     "confidence": "MEDIUM"
+     "source": "model_input_unsourced",
+     "confidence": "LOW",
+     "notes": "No published source is confirmed for this value. Hossain 2022, cited in earlier versions, uses 0.045 cm2/Vs. In a test this difference had little effect on the results."
     },
     "mu_p_cm2_Vs": {
-     "value": 0.01,
-     "source": "savva_2019_solrrl_PEDOT",
-     "confidence": "MEDIUM"
+     "value": 0.045,
+     "source": "hossain_2022_acs_omega",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "doping_cm3": {
      "value": 1e+18,
@@ -2296,7 +2400,6 @@
     "Eg_eV": {
      "value": 1.58,
      "source": "hossain_2022_acs_omega",
-     "secondary_source": "haider_2018_jappa_cusbs2",
      "confidence": "HIGH",
      "notes": "Hossain 2022 Table 2 CuSbS2 column. Direct optical bandgap."
     },
@@ -2361,7 +2464,6 @@
     "Eg_eV": {
      "value": 2.2,
      "source": "hossain_2022_acs_omega",
-     "secondary_source": "amu_2020_jpscond_v2o5",
      "confidence": "HIGH"
     },
     "chi_eV": {
@@ -2547,49 +2649,57 @@
    "parameters": {
     "Eg_eV": {
      "value": 3.3,
-     "source": "haider_2018_jappa_cusbs2",
+     "source": "noman_2023_rscadv",
      "confidence": "MEDIUM",
-     "notes": "Wide bandgap p-type oxide; reported in multiple SCAPS-1D simulation papers including FAPbI3 device study."
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "chi_eV": {
      "value": 2.2,
-     "source": "haider_2018_jappa_cusbs2",
-     "confidence": "MEDIUM"
+     "source": "noman_2023_rscadv",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "eps_r": {
-     "value": 6.5,
-     "source": "haider_2018_jappa_cusbs2",
-     "confidence": "MEDIUM"
+     "value": 9.77,
+     "source": "noman_2023_rscadv",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nc_cm3": {
-     "value": 2.5e+19,
-     "source": "haider_2018_jappa_cusbs2",
-     "confidence": "MEDIUM"
+     "value": 2.2e+18,
+     "source": "noman_2023_rscadv",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nv_cm3": {
      "value": 1.8e+19,
-     "source": "haider_2018_jappa_cusbs2",
-     "confidence": "MEDIUM"
+     "source": "noman_2023_rscadv",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "mu_n_cm2_Vs": {
-     "value": 0.5,
-     "source": "haider_2018_jappa_cusbs2",
-     "confidence": "MEDIUM"
+     "value": 0.1,
+     "source": "noman_2023_rscadv",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "mu_p_cm2_Vs": {
-     "value": 9.42,
-     "source": "haider_2018_jappa_cusbs2",
-     "confidence": "MEDIUM"
+     "value": 0.46,
+     "source": "noman_2023_rscadv",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "doping_cm3": {
-     "value": 1e+18,
-     "source": "haider_2018_jappa_cusbs2",
-     "confidence": "MEDIUM"
+     "value": 3.6e+18,
+     "source": "noman_2023_rscadv",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "Nt_cm3": {
      "value": 1000000000000000.0,
-     "source": "haider_2018_jappa_cusbs2",
-     "confidence": "MEDIUM"
+     "source": "noman_2023_rscadv",
+     "confidence": "MEDIUM",
+     "method": "Device-simulation input, value read from the parameter table"
     },
     "interface_srv_cm_s": {
      "value": 20000.0,
@@ -2709,6 +2819,11 @@
    "version": "3.1.0",
    "date": "2026-07-04",
    "changes": "Added CdTe technology family (CdTe absorber, CdS window, p+ CdTe back-surface layer) with Gloeckler 2003 baseline provenance; refs gloeckler_2003_wcpec, song_2016_vacuum, kephart_2016_solmat, ultrathin_cdte_2023_rg."
+  },
+  {
+   "version": "1.3.1 (tool)",
+   "date": "2026-12-26",
+   "changes": "References corrected after a DOI check. Values without a source replaced by published ones or marked as model inputs, see CHANGELOG.md."
   }
  ]
 }
