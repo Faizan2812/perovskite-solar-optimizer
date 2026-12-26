@@ -93,7 +93,7 @@ D8–D10 reference values: same Hossain paper, Figure 4(b) "TiO₂" panel.
 
 ## Experimental benchmark (7 fabricated cells)
 
-The mean PCE error is 14.4% and the largest is 26.4%. The per-device results are
+The mean PCE error is 14.6% and the largest is 26.4%. The per-device results are
 in `EXPERIMENTAL_BENCHMARK_REPORT.md`, which
 `scripts/run_experimental_benchmark.py` writes.
 

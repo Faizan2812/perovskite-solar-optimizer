@@ -14,12 +14,13 @@
 
     {
       "id": "saliba_2016_triple_cation",
-      "jv_values_checked": false,
+      "jv_values_checked": true,
+      "source_note": "Checked against the paper on 2026-12-26. Figure 5a gives 21.17% in the reverse scan and a stabilized output of 21.1%. Voc and Jsc are read from that figure, and the fill factor is calculated from them. Earlier versions gave Jsc 22.8 mA cm-2 and FF 0.806. The exact values are in Table S4 of the paper, which has not been checked. The thicknesses and the trap density are model inputs.",
       "citation": "M. Saliba et al., 'Cesium-containing triple cation perovskite solar cells: improved stability, reproducibility and high efficiency,' Energy Environ. Sci. 9, 1989 (2016)",
       "doi": "10.1039/C5EE03874J",
       "year": 2016,
-      "architecture": "n-i-p planar",
-      "stack_description": "FTO / TiO2 / Cs0.05(MA0.17FA0.83)0.95Pb(I0.83Br0.17)3 / Spiro-OMeTAD / Au",
+      "architecture": "n-i-p mesoporous",
+      "stack_description": "FTO / c-TiO2 / Li-doped mp-TiO2 / Cs0.05(MA0.17FA0.83)0.95Pb(I0.83Br0.17)3 / Spiro-OMeTAD / Au",
       "stack": {
         "htl": "Spiro-OMeTAD",
         "absorber": "FAPbI3",
@@ -34,23 +35,23 @@
       "measured": {
         "PCE_percent": 21.1,
         "Voc_V": 1.147,
-        "Jsc_mA_cm2": 22.8,
-        "FF_fraction": 0.806,
-        "cell_area_cm2": 0.16,
-        "conditions": "AM1.5G, 100 mW/cm^2, 25 C, reverse scan"
+        "Jsc_mA_cm2": 23.5,
+        "FF_fraction": 0.783,
+        "conditions": "AM1.5G, stabilized output at the maximum power point"
       },
-      "certification": "Internal (Fraunhofer ISE). Not NREL-certified.",
+      "certification": "Not certified.",
       "accept_threshold_pct": {"PCE": 25, "Voc": 10, "Jsc": 20, "FF": 10},
       "known_challenges_for_1D_solver": [
         "Triple-cation composition not in the DB; parameter proxy introduces unknown bias.",
-        "Measured area (0.16 cm^2) is larger than typical single-grain-dominated cells; grain boundary effects matter."
+        "The mesoporous TiO2 layer is modelled as a flat layer."
       ],
       "expected_outcome": "PCE within 20 percent of measured; Voc closer (10 percent); Jsc could be off by up to 20 percent due to optical model simplifications."
     },
 
     {
       "id": "jeon_2018_DM_fluorene_HTL",
-      "jv_values_checked": false,
+      "jv_values_checked": true,
+      "source_note": "Checked against the paper on 2026-12-26: reverse scan of the best cell 23.2%, 1.144 V, 24.91 mA cm-2, FF 81.29%, area 0.0939 cm2, certified 22.6%. The paper gives a perovskite thickness of 500 to 600 nm and a hole layer of about 150 nm. The trap density and the TiO2 thickness are model inputs.",
       "citation": "N. J. Jeon et al., 'A fluorene-terminated hole-transporting material for highly efficient and stable perovskite solar cells,' Nat. Energy 3, 682 (2018)",
       "doi": "10.1038/s41560-018-0200-6",
       "year": 2018,
@@ -72,9 +73,9 @@
         "certified_PCE_percent": 22.6,
         "Voc_V": 1.144,
         "Jsc_mA_cm2": 24.91,
-        "FF_fraction": 0.815,
-        "cell_area_cm2": 0.094,
-        "conditions": "AM1.5G, certified by Newport"
+        "FF_fraction": 0.813,
+        "cell_area_cm2": 0.0939,
+        "conditions": "AM1.5G, reverse scan of the best cell, a certified value was obtained from Newport"
       },
       "certification": "Newport Corp. certified.",
       "accept_threshold_pct": {"PCE": 25, "Voc": 10, "Jsc": 20, "FF": 15},
@@ -86,7 +87,8 @@
 
     {
       "id": "liu_2013_vapor_deposition",
-      "jv_values_checked": false,
+      "jv_values_checked": true,
+      "source_note": "Checked against the paper on 2026-12-26: Table 1 gives 15.4%, 1.07 V, 21.5 mA cm-2 and FF 0.67, and the film thickness is about 330 nm. The masked area is 0.076 cm2 (earlier versions gave 0.0625). The transport layer thicknesses and the trap density are model inputs.",
       "citation": "M. Liu, M. B. Johnston, H. J. Snaith, 'Efficient planar heterojunction perovskite solar cells by vapour deposition,' Nature 501, 395 (2013)",
       "doi": "10.1038/nature12509",
       "year": 2013,
@@ -107,8 +109,8 @@
         "Voc_V": 1.07,
         "Jsc_mA_cm2": 21.5,
         "FF_fraction": 0.67,
-        "cell_area_cm2": 0.0625,
-        "conditions": "AM1.5G, 100 mW/cm^2"
+        "cell_area_cm2": 0.076,
+        "conditions": "AM1.5G, 101 mW/cm^2"
       },
       "certification": "Internal measurement.",
       "accept_threshold_pct": {"PCE": 25, "Voc": 10, "Jsc": 15, "FF": 15},
@@ -194,31 +196,31 @@
       "doi": "10.1126/science.aaa9272",
       "year": 2015,
       "architecture": "n-i-p mesoporous",
-      "stack_description": "FTO / TiO2 / FAPbI3-based / organic HTL / Au",
+      "stack_description": "FTO / bl-TiO2 / mp-TiO2 / FAPbI3-based / PTAA / Au",
       "stack": {
         "htl": "Spiro-OMeTAD",
         "absorber": "FAPbI3",
         "etl": "TiO2",
         "d_htl_nm": 180,
-        "d_abs_nm": 600,
+        "d_abs_nm": 500,
         "d_etl_nm": 30,
         "Nt_cm3": 1e15,
         "T_K": 300,
-        "composition_note": "The layer thicknesses and the trap density are assumed model inputs, not values from the paper."
+        "composition_note": "The absorber thickness is from the paper. The other thicknesses and the trap density are assumed model inputs."
       },
       "measured": {
-        "PCE_percent": 20.1,
+        "PCE_percent": 20.2,
         "certified_PCE_percent": 20.1,
         "Voc_V": 1.06,
         "Jsc_mA_cm2": 24.7,
-        "FF_fraction": 0.77,
+        "FF_fraction": 0.775,
         "conditions": "AM1.5G"
       },
-      "jv_values_checked": false,
-      "source_note": "Voc, Jsc and FF have not been checked against the full paper. They do not affect the efficiency error.",
+      "jv_values_checked": true,
+      "source_note": "Checked against the paper on 2026-12-26: best cell 20.2%, 1.06 V, 24.7 mA cm-2, FF 77.5%, certified 20.1%. The perovskite is about 500 nm thick and the hole layer is PTAA. Version 1.3.3 used 20.1%, FF 0.77 and 600 nm. The other thicknesses and the trap density are model inputs.",
       "accept_threshold_pct": {"PCE": 25, "Voc": 10, "Jsc": 20, "FF": 15},
       "known_challenges_for_1D_solver": [
-        "The mesoporous TiO2 layer is modelled as a flat layer, and the organic HTL as Spiro-OMeTAD."
+        "The mesoporous TiO2 layer is modelled as a flat layer, and PTAA as Spiro-OMeTAD, because PTAA is not in the database."
       ]
     },
 
@@ -243,13 +245,14 @@
       "measured": {
         "PCE_percent": 25.2,
         "certified_PCE_percent": 25.2,
-        "Voc_V": 1.182,
-        "Jsc_mA_cm2": 25.4,
-        "FF_fraction": 0.84,
+        "Voc_V": 1.181,
+        "Jsc_mA_cm2": 25.14,
+        "FF_fraction": 0.848,
+        "cell_area_cm2": 0.0937,
         "conditions": "AM1.5G"
       },
-      "jv_values_checked": false,
-      "source_note": "Voc, Jsc and FF have not been checked against the full paper. They do not affect the efficiency error.",
+      "jv_values_checked": true,
+      "source_note": "Checked against the paper on 2026-12-26: certified quasi-steady-state result 25.2%, 1.181 V, 25.14 mA cm-2, FF 84.8%, area 0.0937 cm2. Version 1.3.3 used 1.182 V, 25.4 mA cm-2 and 0.84. The main text does not give the absorber thickness, so 600 nm is assumed.",
       "accept_threshold_pct": {"PCE": 25, "Voc": 10, "Jsc": 20, "FF": 15},
       "known_challenges_for_1D_solver": [
         "The special SnO2 layer and the surface treatment are not in the model."
@@ -275,15 +278,15 @@
         "composition_note": "The layer thicknesses and the trap density are assumed model inputs, not values from the paper."
       },
       "measured": {
-        "PCE_percent": 25.8,
+        "PCE_percent": 25.83,
         "certified_PCE_percent": 25.5,
-        "Voc_V": 1.184,
-        "Jsc_mA_cm2": 25.83,
-        "FF_fraction": 0.84,
+        "Voc_V": 1.189,
+        "Jsc_mA_cm2": 25.71,
+        "FF_fraction": 0.844,
         "conditions": "AM1.5G"
       },
-      "jv_values_checked": false,
-      "source_note": "Voc, Jsc and FF have not been checked against the full paper. They do not affect the efficiency error.",
+      "jv_values_checked": true,
+      "source_note": "Checked against the paper on 2026-12-26: Extended Data Table 1 gives 25.83%, 1.1893 V, 25.71 mA cm-2 and FF 84.43% for the reverse scan, and the certified value is 25.5%. Version 1.3.3 used 25.8%, 1.184 V, 25.83 mA cm-2 and 0.84. The main text does not give the absorber thickness, so 600 nm is assumed.",
       "accept_threshold_pct": {"PCE": 25, "Voc": 10, "Jsc": 20, "FF": 15},
       "known_challenges_for_1D_solver": [
         "The coherent interlayer between SnO2 and the perovskite is not in the model."

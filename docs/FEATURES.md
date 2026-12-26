@@ -190,7 +190,7 @@ It doesn't tell you whether those parameters are fabricable.
 
 - **7 fabricated cells**: Saliba 2016, Jeon 2018, Liu 2013, Kim 2019,
   Yang 2015, Yoo 2021 and Min 2021
-- **Mean PCE error**: 14.4%, largest 26.4%, because a 1D solver cannot
+- **Mean PCE error**: 14.6%, largest 26.4%, because a 1D solver cannot
   capture 2D/3D effects
 - `scripts/run_experimental_benchmark.py` repeats the comparison and updates
   this subtab

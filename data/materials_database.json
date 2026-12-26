@@ -1911,7 +1911,7 @@
      "confidence": "MEDIUM",
      "method": "Device-simulation input, value read from the parameter table",
      "secondary_source": "schulz_2014_ees",
-     "notes": "With the band gap of 3.0 eV the hole level is 5.05 eV. Schulz 2014 measured 5.0 +/- 0.1 eV. Published device studies use 2.05 to 2.45 eV, and the scores of absorber mobility and trap density depend on this value."
+     "notes": "With the band gap of 3.0 eV the hole level is 5.05 eV. Schulz 2014 measured 5.0 +/- 0.1 eV for undoped films by photoemission, and Jeon 2018 (10.1038/s41560-018-0200-6) gives 5.22 eV from cyclic voltammetry. Published device studies use 2.05 to 2.45 eV, and the scores of absorber mobility and trap density depend on this value."
     },
     "eps_r": {
      "value": 3.0,

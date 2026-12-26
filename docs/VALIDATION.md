@@ -118,14 +118,16 @@ sharp J-V knee that 1D DD solvers often under-resolve. Expect 2-5% error.
 | Jeon 2018 | 23.2% | 22.6% | 18.1% |
 | Liu 2013 | 15.4% | - | 11.8% |
 | Kim 2019 | 24.02% | 23.48% | 3.7% |
-| Yang 2015 | 20.1% | 20.1% | 5.5% |
+| Yang 2015 | 20.2% | 20.1% | 6.6% |
 | Yoo 2021 | 25.2% | 25.2% | 24.6% |
 | Min 2021 | 25.8% | 25.5% | 26.4% |
 
-The mean error is 14.4%. The Kim cell uses a trap density of 1e14 cm-3 and the
+The mean error is 14.6%. The Kim cell uses a trap density of 1e14 cm-3 and the
 others use 1e15 cm-3. With 1e15 for all cells the Kim error is 21.4% and the
-mean is 17.0%. The last three cells use an assumed absorber thickness of 600 nm.
-Only the Kim values of Voc and Jsc have been checked against the full paper.
+mean is 17.1%. All seven cells have been checked against their papers. The
+absorber thickness is assumed for Saliba, Kim, Yoo and Min, because the main
+text does not give it. Spiro-OMeTAD stands in for the hole layers DM (Jeon) and
+PTAA (Yang), which are not in the database.
 
 ### MASnI3 cell (experimental, lead-free)
 

@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.3.4 (2026-12-26)
+
+### Fixed
+- **All seven laboratory cells checked against their papers.**
+  - Yang 2015: best cell 20.2% (it was 20.1%, the certified value), FF 0.775,
+    absorber 500 nm (it was 600 nm) and a PTAA hole layer.
+  - Saliba 2016: mesoporous cell, Jsc 23.5 mA/cm2 and FF 0.783 from Figure 5a.
+    The area of 0.16 cm2 and the certification note had no support in the main
+    text and were removed.
+  - Yoo 2021 and Min 2021: exact Voc, Jsc and FF.
+  - Jeon 2018 and Liu 2013: values confirmed, cell areas corrected.
+- The mean efficiency error is 14.6% (it was 14.4%). The largest is still 26.4%.
+- The note on the Spiro-OMeTAD electron affinity now also gives the hole level
+  of 5.22 eV reported by Jeon 2018.
+
 ## 1.3.3 (2026-12-26)
 
 ### Changed

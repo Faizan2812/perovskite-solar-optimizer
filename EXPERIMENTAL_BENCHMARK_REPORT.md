@@ -4,24 +4,22 @@ Mode: `dd`  Converged 7/7  Passed 3/7
 
 | Device | Ref PCE | Tool PCE | PCE err% | Voc err% | Jsc err% | FF err% | Pass |
 |--------|---------|----------|----------|----------|----------|---------|------|
-| saliba_2016_triple_cation | 21.1 | 18.8 | 11.1 | 10.5 | 11.6 | 10.9 | no |
-| jeon_2018_DM_fluorene_HTL | 23.2 | 19.0 | 18.1 | 11.4 | 9.1 | 15.4 | no |
+| saliba_2016_triple_cation | 21.1 | 18.8 | 11.1 | 10.5 | 8.3 | 8.3 | no |
+| jeon_2018_DM_fluorene_HTL | 23.2 | 19.0 | 18.1 | 11.4 | 9.1 | 15.1 | no |
 | liu_2013_vapor_deposition | 15.4 | 17.2 | 11.8 | 2.9 | 2.1 | 10.8 | yes |
 | wang_2019_lead_free_MASnI3 | 7.5 | 12.7 | 69.0 | 68.5 | 41.4 | 28.9 | no |
 | kim_2019_FAPbI3_MACl | 24.0 | 23.1 | 3.7 | 3.0 | 2.1 | 2.6 | yes |
-| yang_2015_intramolecular_exchange | 20.1 | 19.0 | 5.5 | 4.4 | 10.3 | 10.6 | yes |
-| yoo_2021_carrier_management | 25.2 | 19.0 | 24.6 | 14.3 | 7.2 | 18.0 | no |
-| min_2021_coherent_interlayer | 25.8 | 19.0 | 26.4 | 14.4 | 5.5 | 18.0 | no |
+| yang_2015_intramolecular_exchange | 20.2 | 18.9 | 6.6 | 3.7 | 5.9 | 8.8 | yes |
+| yoo_2021_carrier_management | 25.2 | 19.0 | 24.6 | 14.2 | 8.3 | 18.8 | no |
+| min_2021_coherent_interlayer | 25.8 | 19.0 | 26.4 | 14.8 | 5.9 | 18.4 | no |
 
 Note: no published source is confirmed for wang_2019_lead_free_MASnI3. It is not included in the summary below.
 
-Note: the measured Voc, Jsc and FF of these cells have not been checked against the full papers: saliba_2016_triple_cation, jeon_2018_DM_fluorene_HTL, liu_2013_vapor_deposition, yang_2015_intramolecular_exchange, yoo_2021_carrier_management, min_2021_coherent_interlayer.
-
 Summary (converged devices only):
-- PCE error mean 14.4%, median 11.8%, max 26.4%
+- PCE error mean 14.6%, median 11.8%, max 26.4%
 - Voc error median 10.5%
-- Jsc error median 7.2%
-- FF  error median 10.9%
+- Jsc error median 5.9%
+- FF  error median 10.8%
 
 ### Honest interpretation
 
